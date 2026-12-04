@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-04T07:59:24Z",
-    "attempted_at": "2026-12-04T07:59:24Z",
+    "generated_at_utc": "2026-12-04T20:55:49Z",
+    "attempted_at": "2026-12-04T20:55:49Z",
     "provider": "RSS_FALLBACK",
     "status": "ok-fallback",
     "timespan": "6h",
@@ -9,44 +9,46 @@
     "streams": [
       {
         "name": "core",
-        "status": "error",
-        "error": "rate_limited status=429",
-        "fetched": 0
+        "status": "ok",
+        "fetched": 0,
+        "query_repaired": true,
+        "possibly_truncated": false
       },
       {
         "name": "tripwire",
-        "status": "error",
-        "error": "rate_limited status=429",
-        "fetched": 0
+        "status": "ok",
+        "fetched": 0,
+        "query_repaired": false,
+        "possibly_truncated": false
       },
       {
         "name": "rss_fallback",
         "status": "ok",
-        "fetched": 12,
+        "fetched": 6,
         "feeds": [
           {
             "outlet": "BBC News",
             "status": "ok",
-            "items": 38,
-            "kept": 2
+            "items": 36,
+            "kept": 1
           },
           {
             "outlet": "Al Jazeera",
             "status": "ok",
             "items": 25,
-            "kept": 6
+            "kept": 2
           },
           {
             "outlet": "France 24",
             "status": "ok",
             "items": 24,
-            "kept": 4
+            "kept": 3
           }
         ]
       }
     ],
-    "fetched_articles": 12,
-    "previous_event_count": 120,
+    "fetched_articles": 6,
+    "previous_event_count": 12,
     "retained_previous": false,
     "date_semantics": "GDELT seendate is discovery time; publisher time is null unless supplied by publisher RSS.",
     "tagging": {
@@ -62,10 +64,10 @@
   },
   "events": [
     {
-      "id": "rss_f0998edfd8d579a6",
-      "headline": "Bolivian ex-army chief found guilty of armed uprising in 2024",
-      "url": "https://www.bbc.co.uk/news/articles/cmzxv1dq970ro?at_campaign=rss&at_medium=RSS",
-      "published_at": "2026-12-03T12:44:57Z",
+      "id": "rss_cbaeb84b1477d732",
+      "headline": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_campaign=rss&at_medium=RSS",
+      "published_at": "2026-12-04T12:00:42Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -75,25 +77,23 @@
       "tags": []
     },
     {
-      "id": "rss_d77025cc410eae53",
-      "headline": "Rubio warns Ukraine war risks spreading into other countries",
-      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_campaign=rss&at_medium=RSS",
-      "published_at": "2026-12-02T23:41:16Z",
+      "id": "rss_7636789003164cfe",
+      "headline": "Mosquitoes swarm Khartoum as authorities step up control campaigns",
+      "url": "https://www.aljazeera.com/news/2026/12/4/mosquitoes-swarm-khartoum-as-authorities-step-up-control-campaigns?traffic_source=rss",
+      "published_at": "2026-12-04T20:33:25Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
       "record_kind": "discovery_article",
       "evidence_status": "unreviewed",
-      "source": "BBC News",
-      "tags": [
-        "UKRAINE"
-      ]
+      "source": "Al Jazeera",
+      "tags": []
     },
     {
-      "id": "rss_47d823c07f230e6a",
-      "headline": "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war",
-      "url": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war?traffic_source=rss",
-      "published_at": "2026-12-04T05:22:45Z",
+      "id": "rss_5ab2ba28f48d2979",
+      "headline": "Iran seeks collective cooperation as it hosts ECO summit months into war",
+      "url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
+      "published_at": "2026-12-04T20:05:19Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -105,97 +105,25 @@
       ]
     },
     {
-      "id": "rss_288a677e630baae6",
-      "headline": "AI enables mass surveillance and profiling of the public, study warns",
-      "url": "https://www.aljazeera.com/economy/2026/12/4/ai-enables-mass-surveillance-and-profiling-of-the-public-study-warns?traffic_source=rss",
-      "published_at": "2026-12-04T04:20:32Z",
+      "id": "rss_1016e2655287ac55",
+      "headline": "Russia says hard to imagine negotiating with Europe as 'transcript' dispute escalates",
+      "url": "https://www.france24.com/en/video/20261204-russia-says-hard-to-imagine-negotiating-with-europe-as-transcript-dispute-escalates",
+      "published_at": "2026-12-04T16:25:01Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
       "record_kind": "discovery_article",
       "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
-      "tags": []
-    },
-    {
-      "id": "rss_58d453417ccfe9f8",
-      "headline": "Moscow warns of reciprocal action unless US frees Russian reporter",
-      "url": "https://www.aljazeera.com/news/2026/12/4/russia-warns-of-reciprocal-action-unless-us-frees-state-run-reporter?traffic_source=rss",
-      "published_at": "2026-12-04T03:27:17Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
+      "source": "France 24",
       "tags": [
         "RUSSIA"
       ]
     },
     {
-      "id": "rss_2155354d3714c4b9",
-      "headline": "Salvadoran troops in Haiti seize critical infrastructure from gangs",
-      "url": "https://www.aljazeera.com/news/2026/12/4/salvadoran-troops-in-haiti-seize-critical-infrastructure-from-gangs?traffic_source=rss",
-      "published_at": "2026-12-04T02:23:24Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
-      "tags": [
-        "HAITI"
-      ]
-    },
-    {
-      "id": "rss_d52db6121468217c",
-      "headline": "Iran war live: Saudi air defences intercept Houthi missile over Riyadh",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss",
-      "published_at": "2026-12-04T00:00:00Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
-      "tags": [
-        "IRAN",
-        "SAUDI_ARABIA"
-      ]
-    },
-    {
-      "id": "rss_04b7930a5b346919",
-      "headline": "UN chief condemns drone strike on humanitarian site in Sudan",
-      "url": "https://www.aljazeera.com/news/2026/12/3/un-chief-condemns-drone-strike-on-humanitarian-site-in-sudan?traffic_source=rss",
-      "published_at": "2026-12-03T23:38:42Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
-      "tags": [
-        "SUDAN"
-      ]
-    },
-    {
-      "id": "rss_4abdbd53217198f6",
-      "headline": "Houthi rebels strike central Riyadh for first time in years-long war",
-      "url": "https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war",
-      "published_at": "2026-12-03T22:39:23Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "France 24",
-      "tags": []
-    },
-    {
-      "id": "rss_f0c615c9cd769fc5",
-      "headline": "France holds former Assad adviser for war crimes over 2013 Syria chemical attacks",
-      "url": "https://www.france24.com/en/france/20261203-france-holds-former-assad-adviser-for-war-crimes-over-2013-syria-chemical-attacks",
-      "published_at": "2026-12-03T18:29:43Z",
+      "id": "rss_ef7e94705212a90c",
+      "headline": "Shooting down Russian drones and missiles: Poland threatens intervention in Ukrainian airspace",
+      "url": "https://www.france24.com/en/europe/20261204-shooting-down-russian-drones-and-missiles-poland-threatens-intervention-in-ukrainian-airspace",
+      "published_at": "2026-12-04T15:32:16Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -203,30 +131,14 @@
       "evidence_status": "unreviewed",
       "source": "France 24",
       "tags": [
-        "SYRIA",
-        "FRANCE"
+        "POLAND"
       ]
     },
     {
-      "id": "rss_abb9a1d8caf634b3",
-      "headline": "Our reporters look back the war in Gaza – FRANCE 24's 20th anniversary",
-      "url": "https://www.france24.com/en/video/20261203-covering-%E2%80%93-our-reporters-look-back-the-war-in-gaza-%E2%80%93-france-24-s-20th-anniversary",
-      "published_at": "2026-12-03T16:21:07Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "France 24",
-      "tags": [
-        "FRANCE"
-      ]
-    },
-    {
-      "id": "rss_056c1edb7f406cea",
-      "headline": "Heavy rain floods tents, schools, hospitals in war-battered Gaza",
-      "url": "https://www.france24.com/en/video/20261203-heavy-rain-floods-tents-schools-hospitals-in-war-battered-gaza",
-      "published_at": "2026-12-03T16:19:41Z",
+      "id": "rss_dae4b1e4bf681023",
+      "headline": "Backlash grows in the US over Amazon delivery drones",
+      "url": "https://www.france24.com/en/tv-shows/the-observers/20261204-backlash-grows-us-amazon-delivery-drones",
+      "published_at": "2026-12-04T14:56:14Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
