@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-04T20:55:49Z",
-    "attempted_at": "2026-12-04T20:55:49Z",
+    "generated_at_utc": "2026-12-05T07:56:41Z",
+    "attempted_at": "2026-12-05T07:56:41Z",
     "provider": "RSS_FALLBACK",
     "status": "ok-fallback",
     "timespan": "6h",
@@ -24,19 +24,19 @@
       {
         "name": "rss_fallback",
         "status": "ok",
-        "fetched": 6,
+        "fetched": 9,
         "feeds": [
           {
             "outlet": "BBC News",
             "status": "ok",
-            "items": 36,
-            "kept": 1
+            "items": 32,
+            "kept": 2
           },
           {
             "outlet": "Al Jazeera",
             "status": "ok",
             "items": 25,
-            "kept": 2
+            "kept": 4
           },
           {
             "outlet": "France 24",
@@ -47,8 +47,8 @@
         ]
       }
     ],
-    "fetched_articles": 6,
-    "previous_event_count": 12,
+    "fetched_articles": 9,
+    "previous_event_count": 6,
     "retained_previous": false,
     "date_semantics": "GDELT seendate is discovery time; publisher time is null unless supplied by publisher RSS.",
     "tagging": {
@@ -64,10 +64,10 @@
   },
   "events": [
     {
-      "id": "rss_cbaeb84b1477d732",
-      "headline": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_campaign=rss&at_medium=RSS",
-      "published_at": "2026-12-04T12:00:42Z",
+      "id": "rss_e36977d1e7835552",
+      "headline": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_campaign=rss&at_medium=RSS",
+      "published_at": "2026-12-05T06:57:02Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -77,10 +77,23 @@
       "tags": []
     },
     {
-      "id": "rss_7636789003164cfe",
-      "headline": "Mosquitoes swarm Khartoum as authorities step up control campaigns",
-      "url": "https://www.aljazeera.com/news/2026/12/4/mosquitoes-swarm-khartoum-as-authorities-step-up-control-campaigns?traffic_source=rss",
-      "published_at": "2026-12-04T20:33:25Z",
+      "id": "rss_10b3014eca3dd7ce",
+      "headline": "Warren Buffett made billions - here's what you can learn from his approach to money",
+      "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_campaign=rss&at_medium=RSS",
+      "published_at": "2026-12-05T01:32:28Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "BBC News",
+      "tags": []
+    },
+    {
+      "id": "rss_99abb4c6dcdf5fa3",
+      "headline": "Massive fire engulfs St. Louis warehouse in US",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-st-louis-warehouse-in-us?traffic_source=rss",
+      "published_at": "2026-12-05T07:31:48Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -90,10 +103,38 @@
       "tags": []
     },
     {
-      "id": "rss_5ab2ba28f48d2979",
-      "headline": "Iran seeks collective cooperation as it hosts ECO summit months into war",
-      "url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
-      "published_at": "2026-12-04T20:05:19Z",
+      "id": "rss_e7e9e9570f51958d",
+      "headline": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
+      "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
+      "published_at": "2026-12-05T05:28:55Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "Al Jazeera",
+      "tags": []
+    },
+    {
+      "id": "rss_19db551c46dfc218",
+      "headline": "Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine",
+      "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss",
+      "published_at": "2026-12-05T03:10:28Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "Al Jazeera",
+      "tags": [
+        "PAKISTAN"
+      ]
+    },
+    {
+      "id": "rss_bc0b811618faaf13",
+      "headline": "Iran war live: Tehran says another F-16 shot down US F-16 jet near Hormuz",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
+      "published_at": "2026-12-05T00:00:00Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -102,6 +143,21 @@
       "source": "Al Jazeera",
       "tags": [
         "IRAN"
+      ]
+    },
+    {
+      "id": "rss_e8eb33a3450e77be",
+      "headline": "At least 30 hostages taken at Canadian-run Reko Diq copper-gold mine in Pakistan",
+      "url": "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan",
+      "published_at": "2026-12-05T06:12:11Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "France 24",
+      "tags": [
+        "PAKISTAN"
       ]
     },
     {
@@ -133,19 +189,6 @@
       "tags": [
         "POLAND"
       ]
-    },
-    {
-      "id": "rss_dae4b1e4bf681023",
-      "headline": "Backlash grows in the US over Amazon delivery drones",
-      "url": "https://www.france24.com/en/tv-shows/the-observers/20261204-backlash-grows-us-amazon-delivery-drones",
-      "published_at": "2026-12-04T14:56:14Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "France 24",
-      "tags": []
     }
   ]
 }
