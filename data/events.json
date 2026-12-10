@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-09T11:34:33Z",
-    "attempted_at": "2026-12-09T11:34:33Z",
+    "generated_at_utc": "2026-12-10T03:13:08Z",
+    "attempted_at": "2026-12-10T03:13:08Z",
     "provider": "RSS_FALLBACK",
     "status": "ok-fallback",
     "timespan": "6h",
@@ -22,19 +22,19 @@
       {
         "name": "rss_fallback",
         "status": "ok",
-        "fetched": 14,
+        "fetched": 13,
         "feeds": [
           {
             "outlet": "BBC News",
             "status": "ok",
-            "items": 36,
+            "items": 37,
             "kept": 4
           },
           {
             "outlet": "Al Jazeera",
             "status": "ok",
             "items": 25,
-            "kept": 7
+            "kept": 6
           },
           {
             "outlet": "France 24",
@@ -45,8 +45,8 @@
         ]
       }
     ],
-    "fetched_articles": 14,
-    "previous_event_count": 120,
+    "fetched_articles": 13,
+    "previous_event_count": 14,
     "retained_previous": false,
     "date_semantics": "GDELT seendate is discovery time; publisher time is null unless supplied by publisher RSS.",
     "tagging": {
@@ -62,17 +62,19 @@
   },
   "events": [
     {
-      "id": "rss_c6b7105ab8fc479c",
-      "headline": "Far right takes power in German state for first time since World War Two",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_campaign=rss&at_medium=RSS",
-      "published_at": "2026-12-08T16:56:50Z",
+      "id": "rss_54819bc8bc454046",
+      "headline": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+      "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_campaign=rss&at_medium=RSS",
+      "published_at": "2026-12-09T14:14:29Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
       "record_kind": "discovery_article",
       "evidence_status": "unreviewed",
       "source": "BBC News",
-      "tags": []
+      "tags": [
+        "JAPAN"
+      ]
     },
     {
       "id": "rss_277fca8a0a1cdbc8",
@@ -116,10 +118,23 @@
       ]
     },
     {
-      "id": "rss_6c3a419faab720c8",
-      "headline": "RSF warns 20-year low in journalist deaths hides growing global risks",
-      "url": "https://www.aljazeera.com/news/2026/12/9/number-of-journalists-killed-worldwide-falls-but-progress-deceptive-rsf?traffic_source=rss",
-      "published_at": "2026-12-09T10:49:38Z",
+      "id": "rss_7943b0135dbd6cda",
+      "headline": "Nvidia cuts Jensen Huang’s pay to $1, warns of ‘material’ penalties risk",
+      "url": "https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk?traffic_source=rss",
+      "published_at": "2026-12-10T02:21:22Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "Al Jazeera",
+      "tags": []
+    },
+    {
+      "id": "rss_3f33f1f1a598aad0",
+      "headline": "Ukraine, US and Europe weigh peace talks with Russia",
+      "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss",
+      "published_at": "2026-12-10T02:05:53Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -127,14 +142,45 @@
       "evidence_status": "unreviewed",
       "source": "Al Jazeera",
       "tags": [
-        "RAPID_SUPPORT_FORCES"
+        "RUSSIA",
+        "UKRAINE"
       ]
     },
     {
-      "id": "rss_b18baa7566738240",
-      "headline": "New US sanctions on Iran’s oil trade: What are they, whom do they target?",
-      "url": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target?traffic_source=rss",
-      "published_at": "2026-12-09T10:46:41Z",
+      "id": "rss_768dcb2db1be8c16",
+      "headline": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
+      "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss",
+      "published_at": "2026-12-10T02:00:56Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "Al Jazeera",
+      "tags": [
+        "SUDAN"
+      ]
+    },
+    {
+      "id": "rss_a1b7513a0df935f6",
+      "headline": "Who are the foreign military contractors operating in eastern DRC?",
+      "url": "https://www.aljazeera.com/news/2026/12/10/who-are-the-foreign-military-contractors-operating-in-eastern-drc?traffic_source=rss",
+      "published_at": "2026-12-10T00:06:18Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "Al Jazeera",
+      "tags": [
+        "DEMOCRATIC_REPUBLIC_OF_CONGO"
+      ]
+    },
+    {
+      "id": "rss_ec47763fd5fe12a6",
+      "headline": "Iran war live: Trump says US is ‘winning’, cannot ‘quit’ war with Iran",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue?traffic_source=rss",
+      "published_at": "2026-12-10T00:00:00Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -146,10 +192,10 @@
       ]
     },
     {
-      "id": "rss_9edf8e80261e7465",
-      "headline": "What is neuralese, the AI ‘language’ Microsoft is warning about?",
-      "url": "https://www.aljazeera.com/news/2026/12/9/what-is-neuralese-the-ai-language-microsoft-is-warning-about?traffic_source=rss",
-      "published_at": "2026-12-09T09:33:43Z",
+      "id": "rss_95c6691b96034f7b",
+      "headline": "One killed in drone attack that Colombian president says targeted him",
+      "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss",
+      "published_at": "2026-12-09T22:26:58Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -159,109 +205,43 @@
       "tags": []
     },
     {
-      "id": "rss_9648f3af9a7d8049",
-      "headline": "Lebanon in crisis: Do escalating protests mark a point of no return?",
-      "url": "https://www.aljazeera.com/features/2026/12/9/lebanon-in-crisis-do-escalating-protests-mark-a-point-of-no-return?traffic_source=rss",
-      "published_at": "2026-12-09T09:23:10Z",
+      "id": "rss_eb41859b003fa7a0",
+      "headline": "AI tools driving explosive growth of child sexual abuse material online, NGO warns",
+      "url": "https://www.france24.com/en/tv-shows/a-propos/20261209-ai-tools-driving-explosive-growth-of-child-sexual-abuse-material-online-ngo-warns",
+      "published_at": "2026-12-09T22:02:01Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
       "record_kind": "discovery_article",
       "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
-      "tags": [
-        "LEBANON"
-      ]
-    },
-    {
-      "id": "rss_b7e109f39b0ad19a",
-      "headline": "Iran’s Araghchi visits Iraq amid US war: Why it matters",
-      "url": "https://www.aljazeera.com/news/2026/12/9/irans-araghchi-visits-iraq-amid-us-war-why-it-matters?traffic_source=rss",
-      "published_at": "2026-12-09T09:15:54Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
-      "tags": [
-        "IRAN",
-        "IRAQ"
-      ]
-    },
-    {
-      "id": "rss_99485b2510d9702d",
-      "headline": "British Palestinian filmmaker dedicates Best British Short award to Gaza",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-clip-bifa-award-to-children-of-gaza?traffic_source=rss",
-      "published_at": "2026-12-09T08:09:37Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
+      "source": "France 24",
       "tags": []
     },
     {
-      "id": "rss_f7d7b6a395e79867",
-      "headline": "North Korea fires multiple short-range ballistic missiles",
-      "url": "https://www.aljazeera.com/news/2026/12/9/north-korea-fires-possible-ballistic-missile-into-the-sea?traffic_source=rss",
-      "published_at": "2026-12-09T07:43:46Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
-      "tags": [
-        "NORTH_KOREA"
-      ]
-    },
-    {
-      "id": "rss_0b2b53d57fe7aa48",
-      "headline": "Finland announces Ukraine aid deal amid Russian military build-up on border",
-      "url": "https://www.france24.com/en/video/20261209-finland-announces-ukraine-aid-deal-amid-russian-military-build-up-on-border",
-      "published_at": "2026-12-09T09:57:49Z",
+      "id": "rss_4ce38a6da4dac5f2",
+      "headline": "AI tools driving explosive growth of child sexual abuse material online, NGO warns",
+      "url": "https://www.france24.com/en/ai-tools-driving-explosive-growth-of-child-sexual-abuse-material-online-ngo-warns",
+      "published_at": "2026-12-09T22:00:28Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
       "record_kind": "discovery_article",
       "evidence_status": "unreviewed",
       "source": "France 24",
-      "tags": [
-        "UKRAINE"
-      ]
+      "tags": []
     },
     {
-      "id": "rss_258efa0a88638a14",
-      "headline": "North Korea launches ballistic missiles towards sea, Seoul's military says",
-      "url": "https://www.france24.com/en/asia-pacific/20261209-north-korea-launches-suspected-missile-towards-sea-seoul-military-says",
-      "published_at": "2026-12-09T08:18:58Z",
+      "id": "rss_b096fb01d3514dbf",
+      "headline": "French consumers warned over potentially dangerous counterfeit Xmas goods",
+      "url": "https://www.france24.com/en/video/20261209-french-consumers-warned-over-potentially-dangerous-counterfeit-xmas-goods",
+      "published_at": "2026-12-09T15:00:28Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
       "record_kind": "discovery_article",
       "evidence_status": "unreviewed",
       "source": "France 24",
-      "tags": [
-        "NORTH_KOREA"
-      ]
-    },
-    {
-      "id": "rss_8fe8d8c5537cd007",
-      "headline": "Afghanistan launches strikes on Pakistan as conflict intensifies",
-      "url": "https://www.france24.com/en/middle-east/20261209-afghanistan-launches-retaliatory-strikes-on-pakistan-as-conflict-intensifies",
-      "published_at": "2026-12-09T00:33:27Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "France 24",
-      "tags": [
-        "PAKISTAN",
-        "AFGHANISTAN"
-      ]
+      "tags": []
     }
   ]
 }
