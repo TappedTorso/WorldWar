@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-10T03:13:08Z",
-    "attempted_at": "2026-12-10T03:13:08Z",
+    "generated_at_utc": "2026-12-10T22:56:14Z",
+    "attempted_at": "2026-12-10T22:56:14Z",
     "provider": "RSS_FALLBACK",
     "status": "ok-fallback",
     "timespan": "6h",
@@ -9,9 +9,10 @@
     "streams": [
       {
         "name": "core",
-        "status": "error",
-        "error": "rate_limited status=429",
-        "fetched": 0
+        "status": "ok",
+        "fetched": 0,
+        "query_repaired": true,
+        "possibly_truncated": false
       },
       {
         "name": "tripwire",
@@ -22,31 +23,31 @@
       {
         "name": "rss_fallback",
         "status": "ok",
-        "fetched": 13,
+        "fetched": 11,
         "feeds": [
           {
             "outlet": "BBC News",
             "status": "ok",
-            "items": 37,
+            "items": 36,
             "kept": 4
           },
           {
             "outlet": "Al Jazeera",
             "status": "ok",
             "items": 25,
-            "kept": 6
+            "kept": 2
           },
           {
             "outlet": "France 24",
             "status": "ok",
             "items": 24,
-            "kept": 3
+            "kept": 5
           }
         ]
       }
     ],
-    "fetched_articles": 13,
-    "previous_event_count": 14,
+    "fetched_articles": 11,
+    "previous_event_count": 13,
     "retained_previous": false,
     "date_semantics": "GDELT seendate is discovery time; publisher time is null unless supplied by publisher RSS.",
     "tagging": {
@@ -62,51 +63,10 @@
   },
   "events": [
     {
-      "id": "rss_54819bc8bc454046",
-      "headline": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
-      "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_campaign=rss&at_medium=RSS",
-      "published_at": "2026-12-09T14:14:29Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "BBC News",
-      "tags": [
-        "JAPAN"
-      ]
-    },
-    {
-      "id": "rss_277fca8a0a1cdbc8",
-      "headline": "World on borrowed time with AI safety, Microsoft warns",
-      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_campaign=rss&at_medium=RSS",
-      "published_at": "2026-12-08T17:47:05Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "BBC News",
-      "tags": []
-    },
-    {
-      "id": "rss_c323028a30d91c65",
-      "headline": "North Koreans told to use app to donate for warships",
-      "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_campaign=rss&at_medium=RSS",
-      "published_at": "2026-12-08T04:19:33Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "BBC News",
-      "tags": []
-    },
-    {
-      "id": "rss_847fc183e8bbf76c",
-      "headline": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_campaign=rss&at_medium=RSS",
-      "published_at": "2026-12-08T12:18:11Z",
+      "id": "rss_dded2bf3930c7fbc",
+      "headline": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+      "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_campaign=rss&at_medium=RSS",
+      "published_at": "2026-12-10T13:44:50Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -118,69 +78,53 @@
       ]
     },
     {
-      "id": "rss_7943b0135dbd6cda",
-      "headline": "Nvidia cuts Jensen Huang’s pay to $1, warns of ‘material’ penalties risk",
-      "url": "https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk?traffic_source=rss",
-      "published_at": "2026-12-10T02:21:22Z",
+      "id": "rss_19a2b8b8c6d398f3",
+      "headline": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_campaign=rss&at_medium=RSS",
+      "published_at": "2026-12-10T10:10:25Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
       "record_kind": "discovery_article",
       "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
+      "source": "BBC News",
+      "tags": [
+        "CHINA"
+      ]
+    },
+    {
+      "id": "rss_54cfb688c776f95b",
+      "headline": "Colombian president says his helicopter was targeted in drone attack that killed woman",
+      "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_campaign=rss&at_medium=RSS",
+      "published_at": "2026-12-10T06:07:39Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "BBC News",
       "tags": []
     },
     {
-      "id": "rss_3f33f1f1a598aad0",
-      "headline": "Ukraine, US and Europe weigh peace talks with Russia",
-      "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss",
-      "published_at": "2026-12-10T02:05:53Z",
+      "id": "rss_311ee98ae07c8086",
+      "headline": "'No more dresses from Dubai' - Goma finds glamour amid DR Congo war",
+      "url": "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o?at_campaign=rss&at_medium=RSS",
+      "published_at": "2026-12-10T00:28:17Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
       "record_kind": "discovery_article",
       "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
-      "tags": [
-        "RUSSIA",
-        "UKRAINE"
-      ]
-    },
-    {
-      "id": "rss_768dcb2db1be8c16",
-      "headline": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
-      "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss",
-      "published_at": "2026-12-10T02:00:56Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
-      "tags": [
-        "SUDAN"
-      ]
-    },
-    {
-      "id": "rss_a1b7513a0df935f6",
-      "headline": "Who are the foreign military contractors operating in eastern DRC?",
-      "url": "https://www.aljazeera.com/news/2026/12/10/who-are-the-foreign-military-contractors-operating-in-eastern-drc?traffic_source=rss",
-      "published_at": "2026-12-10T00:06:18Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
+      "source": "BBC News",
       "tags": [
         "DEMOCRATIC_REPUBLIC_OF_CONGO"
       ]
     },
     {
-      "id": "rss_ec47763fd5fe12a6",
-      "headline": "Iran war live: Trump says US is ‘winning’, cannot ‘quit’ war with Iran",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue?traffic_source=rss",
-      "published_at": "2026-12-10T00:00:00Z",
+      "id": "rss_1ca49d9a9b24a14a",
+      "headline": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
+      "url": "https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion?traffic_source=rss",
+      "published_at": "2026-12-10T21:23:28Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -188,27 +132,61 @@
       "evidence_status": "unreviewed",
       "source": "Al Jazeera",
       "tags": [
-        "IRAN"
+        "LEBANON"
       ]
     },
     {
-      "id": "rss_95c6691b96034f7b",
-      "headline": "One killed in drone attack that Colombian president says targeted him",
-      "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss",
-      "published_at": "2026-12-09T22:26:58Z",
+      "id": "rss_45547830d93a5e55",
+      "headline": "Women in Yemen face growing hardship as war rages on",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss",
+      "published_at": "2026-12-10T20:12:28Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
       "record_kind": "discovery_article",
       "evidence_status": "unreviewed",
       "source": "Al Jazeera",
-      "tags": []
+      "tags": [
+        "YEMEN"
+      ]
     },
     {
-      "id": "rss_eb41859b003fa7a0",
-      "headline": "AI tools driving explosive growth of child sexual abuse material online, NGO warns",
-      "url": "https://www.france24.com/en/tv-shows/a-propos/20261209-ai-tools-driving-explosive-growth-of-child-sexual-abuse-material-online-ngo-warns",
-      "published_at": "2026-12-09T22:02:01Z",
+      "id": "rss_2d7d4423d72fa8fe",
+      "headline": "Sudan RSF chief says three and a half year war isn't his fault",
+      "url": "https://www.france24.com/en/sudan-rsf-chief-says-three-and-a-half-year-war-isn-t-his-fault",
+      "published_at": "2026-12-10T21:46:58Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "France 24",
+      "tags": [
+        "SUDAN",
+        "RAPID_SUPPORT_FORCES"
+      ]
+    },
+    {
+      "id": "rss_daf078534ae1501c",
+      "headline": "Elon Musk’s Starlink found in Iranian military hands, FRANCE 24 reveals",
+      "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261210-iran-war-elon-musk-s-starlink-found-in-iranian-military-hands-france-24-reveals",
+      "published_at": "2026-12-10T20:40:32Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "France 24",
+      "tags": [
+        "IRAN",
+        "FRANCE"
+      ]
+    },
+    {
+      "id": "rss_05724fb075d84afc",
+      "headline": "Artificial Intelligence: World entering ‘new age’ of warfare, says Macron",
+      "url": "https://www.france24.com/en/video/20261210-artificial-intelligence-world-entering-new-age-of-warfare-says-macron",
+      "published_at": "2026-12-10T16:12:20Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -218,30 +196,34 @@
       "tags": []
     },
     {
-      "id": "rss_4ce38a6da4dac5f2",
-      "headline": "AI tools driving explosive growth of child sexual abuse material online, NGO warns",
-      "url": "https://www.france24.com/en/ai-tools-driving-explosive-growth-of-child-sexual-abuse-material-online-ngo-warns",
-      "published_at": "2026-12-09T22:00:28Z",
+      "id": "rss_899851f5bd17de3a",
+      "headline": "Putin declines to give timeline to end Ukraine war at annual end-of-year news conference",
+      "url": "https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference",
+      "published_at": "2026-12-10T16:11:58Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
       "record_kind": "discovery_article",
       "evidence_status": "unreviewed",
       "source": "France 24",
-      "tags": []
+      "tags": [
+        "UKRAINE"
+      ]
     },
     {
-      "id": "rss_b096fb01d3514dbf",
-      "headline": "French consumers warned over potentially dangerous counterfeit Xmas goods",
-      "url": "https://www.france24.com/en/video/20261209-french-consumers-warned-over-potentially-dangerous-counterfeit-xmas-goods",
-      "published_at": "2026-12-09T15:00:28Z",
+      "id": "rss_ed6698f4368a0fb5",
+      "headline": "Putin takes questions on Ukraine war at annual press conference and phone-in",
+      "url": "https://www.france24.com/en/video/20261210-putin-takes-questions-on-ukraine-war-at-annual-press-conference-and-phone-in",
+      "published_at": "2026-12-10T16:00:55Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
       "record_kind": "discovery_article",
       "evidence_status": "unreviewed",
       "source": "France 24",
-      "tags": []
+      "tags": [
+        "UKRAINE"
+      ]
     }
   ]
 }
