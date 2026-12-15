@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-14T14:19:52Z",
-    "attempted_at": "2026-12-14T14:19:52Z",
+    "generated_at_utc": "2026-12-15T14:01:35Z",
+    "attempted_at": "2026-12-15T14:01:35Z",
     "provider": "RSS_FALLBACK",
     "status": "ok-fallback",
     "timespan": "6h",
@@ -15,39 +15,38 @@
       },
       {
         "name": "tripwire",
-        "status": "ok",
-        "fetched": 0,
-        "query_repaired": false,
-        "possibly_truncated": false
+        "status": "error",
+        "error": "rate_limited status=429",
+        "fetched": 0
       },
       {
         "name": "rss_fallback",
         "status": "ok",
-        "fetched": 14,
+        "fetched": 10,
         "feeds": [
           {
             "outlet": "BBC News",
             "status": "ok",
-            "items": 23,
-            "kept": 3
+            "items": 26,
+            "kept": 5
           },
           {
             "outlet": "Al Jazeera",
             "status": "ok",
             "items": 25,
-            "kept": 8
+            "kept": 1
           },
           {
             "outlet": "France 24",
             "status": "ok",
             "items": 24,
-            "kept": 3
+            "kept": 4
           }
         ]
       }
     ],
-    "fetched_articles": 14,
-    "previous_event_count": 120,
+    "fetched_articles": 10,
+    "previous_event_count": 13,
     "retained_previous": false,
     "date_semantics": "GDELT seendate is discovery time; publisher time is null unless supplied by publisher RSS.",
     "tagging": {
@@ -63,10 +62,10 @@
   },
   "events": [
     {
-      "id": "rss_fd07015e0f2116d3",
-      "headline": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
-      "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_campaign=rss&at_medium=RSS",
-      "published_at": "2026-12-14T14:11:36Z",
+      "id": "rss_58bdb2842cfb8108",
+      "headline": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_campaign=rss&at_medium=RSS",
+      "published_at": "2026-12-15T10:24:52Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -74,15 +73,14 @@
       "evidence_status": "unreviewed",
       "source": "BBC News",
       "tags": [
-        "UKRAINE",
-        "NIGERIA"
+        "UKRAINE"
       ]
     },
     {
-      "id": "rss_dba8d50cf13322be",
-      "headline": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
-      "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_campaign=rss&at_medium=RSS",
-      "published_at": "2026-12-14T12:38:03Z",
+      "id": "rss_8482dc67b84c8cb4",
+      "headline": "Russia and Ukraine to swap 3,000 prisoners in largest exchange of war",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_campaign=rss&at_medium=RSS",
+      "published_at": "2026-12-15T13:18:32Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -90,144 +88,70 @@
       "evidence_status": "unreviewed",
       "source": "BBC News",
       "tags": [
-        "COLOMBIA"
+        "RUSSIA",
+        "UKRAINE"
       ]
     },
     {
-      "id": "rss_39a6ba646ea19c45",
-      "headline": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
-      "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_campaign=rss&at_medium=RSS",
-      "published_at": "2026-12-14T12:36:25Z",
+      "id": "rss_c61c8dc1c7bab799",
+      "headline": "US star Dionne Warwick, 86, announces retirement from performing",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_campaign=rss&at_medium=RSS",
+      "published_at": "2026-12-15T11:08:09Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
       "record_kind": "discovery_article",
       "evidence_status": "unreviewed",
       "source": "BBC News",
-      "tags": [
-        "RUSSIA"
-      ]
-    },
-    {
-      "id": "rss_e61e15aa062742a4",
-      "headline": "Drone attack on Sudan’s capital Khartoum kills one",
-      "url": "https://www.aljazeera.com/news/2026/12/14/drone-attack-on-sudans-capital-khartoum-kills-one?traffic_source=rss",
-      "published_at": "2026-12-14T14:02:18Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
-      "tags": [
-        "SUDAN"
-      ]
-    },
-    {
-      "id": "rss_0ca72054445e91ea",
-      "headline": "Six killed in military helicopter crash in Indonesia",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/six-killed-in-military-helicopter-crash-in-indonesia?traffic_source=rss",
-      "published_at": "2026-12-14T11:00:20Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
       "tags": []
     },
     {
-      "id": "rss_04c2a787451f7110",
-      "headline": "Engineers struggle to rebuild hospitals damaged in Israel’s war on Gaza",
-      "url": "https://www.aljazeera.com/features/2026/12/14/engineers-struggle-to-rebuild-hospitals-damaged-in-israels-war-on-gaza?traffic_source=rss",
-      "published_at": "2026-12-14T10:31:36Z",
+      "id": "rss_8637cf59f68bb8e7",
+      "headline": "Billionaire Warren Buffett leaves millions for longtime employees",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_campaign=rss&at_medium=RSS",
+      "published_at": "2026-12-15T12:06:41Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
       "record_kind": "discovery_article",
       "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
-      "tags": [
-        "ISRAEL"
-      ]
-    },
-    {
-      "id": "rss_b0a7b517d190465f",
-      "headline": "Israeli arms firms expand overseas factories to skirt boycotts, sanctions",
-      "url": "https://www.aljazeera.com/news/2026/12/14/israeli-arms-firms-expand-overseas-factories-to-skirt-boycotts-sanctions?traffic_source=rss",
-      "published_at": "2026-12-14T09:46:51Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
+      "source": "BBC News",
       "tags": []
     },
     {
-      "id": "rss_5bdf6aa887fc642b",
-      "headline": "Hezbollah warns of expanding Lebanon protests if demands ignored",
-      "url": "https://www.aljazeera.com/news/2026/12/14/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
-      "published_at": "2026-12-14T09:20:39Z",
+      "id": "rss_f37fbbaeb88169fe",
+      "headline": "Guterres laments deepening conflict and division in farewell to United Nations",
+      "url": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_campaign=rss&at_medium=RSS",
+      "published_at": "2026-12-15T02:18:29Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
       "record_kind": "discovery_article",
       "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
-      "tags": [
-        "LEBANON",
-        "HEZBOLLAH"
-      ]
-    },
-    {
-      "id": "rss_a03ac84dd5e32ca5",
-      "headline": "Aston Martin ends F1 deal with Ondas, US drone maker with links to Israel",
-      "url": "https://www.aljazeera.com/sports/2026/12/14/aston-martin-ends-f1-deal-with-ondas-us-drone-maker-with-links-to-israel?traffic_source=rss",
-      "published_at": "2026-12-14T09:07:40Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
-      "tags": [
-        "ISRAEL"
-      ]
-    },
-    {
-      "id": "rss_807a9faf64c46a09",
-      "headline": "Kuwait condemns Iranian drone and missile attacks as ‘flagrant violation’",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/kuwait-condemns-iranian-drone-and-missile-attacks-as-flagrant?traffic_source=rss",
-      "published_at": "2026-12-14T09:06:21Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
-      "tags": [
-        "KUWAIT"
-      ]
-    },
-    {
-      "id": "rss_7138daeb69b53bb8",
-      "headline": "Serbia bolsters security at military facilities following deadly blast",
-      "url": "https://www.aljazeera.com/news/2026/12/14/serbia-bolsters-security-at-military-facilities-following-deadly-blast?traffic_source=rss",
-      "published_at": "2026-12-14T09:02:28Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
+      "source": "BBC News",
       "tags": []
     },
     {
-      "id": "rss_b9569778894f6ec3",
-      "headline": "🔴 EU slaps sanctions on Iranian cyber unit over European supermarket freezer attacks",
-      "url": "https://www.france24.com/en/europe/20261214-eu-slaps-sanctions-on-iranian-cyber-unit-over-european-supermarket-freezer-attacks",
-      "published_at": "2026-12-14T12:36:44Z",
+      "id": "rss_25bc040ec0bc4260",
+      "headline": "Sudan’s army bombs RSF paramilitary headquarters in Nyala",
+      "url": "https://www.aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala?traffic_source=rss",
+      "published_at": "2026-12-15T08:20:16Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "Al Jazeera",
+      "tags": [
+        "SUDAN",
+        "RAPID_SUPPORT_FORCES"
+      ]
+    },
+    {
+      "id": "rss_b62bb20f4576426d",
+      "headline": "ICC urges EU to act 'now' and protect it from looming US sanctions",
+      "url": "https://www.france24.com/en/europe/20261215-icc-urges-eu-to-act-now-and-protect-it-against-looming-us-sanctions",
+      "published_at": "2026-12-15T12:49:28Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -237,10 +161,10 @@
       "tags": []
     },
     {
-      "id": "rss_75ad00e4fb6a3c40",
-      "headline": "Live: Israel’s new PM vows to have Hamas ‘destroyed or disarmed’ within 18 months",
-      "url": "https://www.france24.com/en/middle-east/20261214-live-iran-has-targeted-us-drone-communication-centre-in-kuwait-guards-say",
-      "published_at": "2026-12-14T06:10:48Z",
+      "id": "rss_1732c4ccc440907b",
+      "headline": "European leaders confront Putin over Ukraine war at G20 summit",
+      "url": "https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit",
+      "published_at": "2026-12-15T00:55:58Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -248,9 +172,37 @@
       "evidence_status": "unreviewed",
       "source": "France 24",
       "tags": [
-        "IRAN",
-        "ISRAEL",
-        "KUWAIT"
+        "UKRAINE"
+      ]
+    },
+    {
+      "id": "rss_8e6aa28f220dc2b6",
+      "headline": "EU sanctions top Rwandan mining CEO over DR Congo mineral trafficking",
+      "url": "https://www.france24.com/en/eu-sanctions-top-rwandan-mining-ceo-over-drc-mineral-trafficking",
+      "published_at": "2026-12-14T21:19:27Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "France 24",
+      "tags": [
+        "DEMOCRATIC_REPUBLIC_OF_CONGO"
+      ]
+    },
+    {
+      "id": "rss_7d00de8eda99737f",
+      "headline": "Putin denies Russian 'invasion' of Ukraine in speech to G20",
+      "url": "https://www.france24.com/en/putin-denies-russian-invasion-of-ukraine-in-speech-to-g20",
+      "published_at": "2026-12-14T20:07:37Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "France 24",
+      "tags": [
+        "UKRAINE"
       ]
     }
   ]
