@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-17T13:17:16Z",
-    "attempted_at": "2026-12-17T13:17:16Z",
+    "generated_at_utc": "2026-12-17T22:11:01Z",
+    "attempted_at": "2026-12-17T22:11:01Z",
     "provider": "RSS_FALLBACK",
     "status": "ok-fallback",
     "timespan": "6h",
@@ -9,9 +9,10 @@
     "streams": [
       {
         "name": "core",
-        "status": "error",
-        "error": "provider_non_json status=200",
-        "fetched": 0
+        "status": "ok",
+        "fetched": 0,
+        "query_repaired": true,
+        "possibly_truncated": false
       },
       {
         "name": "tripwire",
@@ -22,31 +23,31 @@
       {
         "name": "rss_fallback",
         "status": "ok",
-        "fetched": 7,
+        "fetched": 8,
         "feeds": [
           {
             "outlet": "BBC News",
             "status": "ok",
-            "items": 27,
-            "kept": 1
+            "items": 28,
+            "kept": 2
           },
           {
             "outlet": "Al Jazeera",
             "status": "ok",
             "items": 25,
-            "kept": 4
+            "kept": 5
           },
           {
             "outlet": "France 24",
             "status": "ok",
             "items": 24,
-            "kept": 2
+            "kept": 1
           }
         ]
       }
     ],
-    "fetched_articles": 7,
-    "previous_event_count": 12,
+    "fetched_articles": 8,
+    "previous_event_count": 7,
     "retained_previous": false,
     "date_semantics": "GDELT seendate is discovery time; publisher time is null unless supplied by publisher RSS.",
     "tagging": {
@@ -62,6 +63,19 @@
   },
   "events": [
     {
+      "id": "rss_d8ed2e4308ae8496",
+      "headline": "Pilots were warned of bad weather before fatal Florida jet crash",
+      "url": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_campaign=rss&at_medium=RSS",
+      "published_at": "2026-12-17T13:52:29Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "BBC News",
+      "tags": []
+    },
+    {
       "id": "rss_58d84861a04c75d4",
       "headline": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
       "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_campaign=rss&at_medium=RSS",
@@ -75,25 +89,10 @@
       "tags": []
     },
     {
-      "id": "rss_c2d875edef7f61a7",
-      "headline": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
-      "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
-      "published_at": "2026-12-17T12:30:24Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
-      "tags": [
-        "UKRAINE"
-      ]
-    },
-    {
-      "id": "rss_f9fcf6f8442a1ea2",
-      "headline": "Blair knew war on Taliban likely unlawful after 9/11: Official UK papers",
-      "url": "https://www.aljazeera.com/news/2026/12/17/blair-knew-war-on-taliban-likely-unlawful-after-9-11-official-uk?traffic_source=rss",
-      "published_at": "2026-12-17T12:20:40Z",
+      "id": "rss_c66bfe60f30548a3",
+      "headline": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
+      "url": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
+      "published_at": "2026-12-17T20:27:04Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -103,10 +102,23 @@
       "tags": []
     },
     {
-      "id": "rss_249115aabf48ee61",
-      "headline": "Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia",
-      "url": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss",
-      "published_at": "2026-12-17T10:20:38Z",
+      "id": "rss_0bf6ee9b0f26222e",
+      "headline": "‘Small and fat’: Ronaldo accused of body shaming stadium steward",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-cristiano-ronaldo-bullying-remark-steward-controversy?traffic_source=rss",
+      "published_at": "2026-12-17T20:11:10Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "Al Jazeera",
+      "tags": []
+    },
+    {
+      "id": "rss_7553a9ad8ca77703",
+      "headline": "Iran attacks most tankers in single day since start of war",
+      "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
+      "published_at": "2026-12-17T19:44:09Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -114,14 +126,14 @@
       "evidence_status": "unreviewed",
       "source": "Al Jazeera",
       "tags": [
-        "SAUDI_ARABIA"
+        "IRAN"
       ]
     },
     {
-      "id": "rss_b51c2479aadbe60f",
+      "id": "rss_010770001882187b",
       "headline": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
-      "url": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria?traffic_source=rss",
-      "published_at": "2026-12-17T10:07:29Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
+      "published_at": "2026-12-17T17:37:09Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -129,14 +141,28 @@
       "evidence_status": "unreviewed",
       "source": "Al Jazeera",
       "tags": [
+        "ISRAEL",
         "SYRIA"
       ]
     },
     {
-      "id": "rss_58c792e5504193b1",
-      "headline": "Ukraine: Escalating fighting in the Donbas leads to a 'wave of evacuations'",
-      "url": "https://www.france24.com/en/europe/20261217-ukraine-fighting-donbas-wave-evacuations",
-      "published_at": "2026-12-17T10:54:03Z",
+      "id": "rss_70d3da0da36ada4c",
+      "headline": "ICC reveals arrest warrants for Venezuelan officials over alleged crimes",
+      "url": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
+      "published_at": "2026-12-17T16:51:48Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "Al Jazeera",
+      "tags": []
+    },
+    {
+      "id": "rss_02a4263cc6c89682",
+      "headline": "DR Congo: Uvira residents face growing disruption as fighting escalates",
+      "url": "https://www.france24.com/en/video/20261217-dr-congo-uvira-residents-face-growing-disruption-as-fighting-escalates",
+      "published_at": "2026-12-17T15:51:49Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -144,21 +170,8 @@
       "evidence_status": "unreviewed",
       "source": "France 24",
       "tags": [
-        "UKRAINE"
+        "DEMOCRATIC_REPUBLIC_OF_CONGO"
       ]
-    },
-    {
-      "id": "rss_4ee927d1eb927cda",
-      "headline": "Fragile coral reefs face mass bleaching as El Nino fuels ocean warming",
-      "url": "https://www.france24.com/en/environment/20261217-coral-reefs-mass-bleaching-el-nino-ocean-warming",
-      "published_at": "2026-12-17T02:00:14Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "France 24",
-      "tags": []
     }
   ]
 }
