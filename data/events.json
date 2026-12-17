@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-17T05:59:27Z",
-    "attempted_at": "2026-12-17T05:59:27Z",
+    "generated_at_utc": "2026-12-17T13:17:16Z",
+    "attempted_at": "2026-12-17T13:17:16Z",
     "provider": "RSS_FALLBACK",
     "status": "ok-fallback",
     "timespan": "6h",
@@ -9,10 +9,9 @@
     "streams": [
       {
         "name": "core",
-        "status": "ok",
-        "fetched": 0,
-        "query_repaired": true,
-        "possibly_truncated": false
+        "status": "error",
+        "error": "provider_non_json status=200",
+        "fetched": 0
       },
       {
         "name": "tripwire",
@@ -23,31 +22,31 @@
       {
         "name": "rss_fallback",
         "status": "ok",
-        "fetched": 12,
+        "fetched": 7,
         "feeds": [
           {
             "outlet": "BBC News",
             "status": "ok",
-            "items": 28,
+            "items": 27,
             "kept": 1
           },
           {
             "outlet": "Al Jazeera",
             "status": "ok",
             "items": 25,
-            "kept": 5
+            "kept": 4
           },
           {
             "outlet": "France 24",
             "status": "ok",
             "items": 24,
-            "kept": 6
+            "kept": 2
           }
         ]
       }
     ],
-    "fetched_articles": 12,
-    "previous_event_count": 11,
+    "fetched_articles": 7,
+    "previous_event_count": 12,
     "retained_previous": false,
     "date_semantics": "GDELT seendate is discovery time; publisher time is null unless supplied by publisher RSS.",
     "tagging": {
@@ -63,10 +62,10 @@
   },
   "events": [
     {
-      "id": "rss_12c56a6641f2db16",
-      "headline": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_campaign=rss&at_medium=RSS",
-      "published_at": "2026-12-16T00:25:42Z",
+      "id": "rss_58d84861a04c75d4",
+      "headline": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
+      "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_campaign=rss&at_medium=RSS",
+      "published_at": "2026-12-17T07:58:48Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -76,10 +75,10 @@
       "tags": []
     },
     {
-      "id": "rss_6580e2b8d40c09ee",
-      "headline": "Iraq’s al-Zaidi wins support with bid to tackle corruption and armed groups",
-      "url": "https://www.aljazeera.com/news/2026/12/17/iraqs-al-zaidi-wins-support-with-bid-to-tackle-corruption-and-armed-groups?traffic_source=rss",
-      "published_at": "2026-12-17T05:31:23Z",
+      "id": "rss_c2d875edef7f61a7",
+      "headline": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
+      "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
+      "published_at": "2026-12-17T12:30:24Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -87,14 +86,27 @@
       "evidence_status": "unreviewed",
       "source": "Al Jazeera",
       "tags": [
-        "IRAQ"
+        "UKRAINE"
       ]
     },
     {
-      "id": "rss_4f7505bf77117b74",
-      "headline": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
-      "url": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss",
-      "published_at": "2026-12-17T01:02:48Z",
+      "id": "rss_f9fcf6f8442a1ea2",
+      "headline": "Blair knew war on Taliban likely unlawful after 9/11: Official UK papers",
+      "url": "https://www.aljazeera.com/news/2026/12/17/blair-knew-war-on-taliban-likely-unlawful-after-9-11-official-uk?traffic_source=rss",
+      "published_at": "2026-12-17T12:20:40Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "Al Jazeera",
+      "tags": []
+    },
+    {
+      "id": "rss_249115aabf48ee61",
+      "headline": "Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia",
+      "url": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss",
+      "published_at": "2026-12-17T10:20:38Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -102,14 +114,14 @@
       "evidence_status": "unreviewed",
       "source": "Al Jazeera",
       "tags": [
-        "IRAQ"
+        "SAUDI_ARABIA"
       ]
     },
     {
-      "id": "rss_c21e82b35801fefc",
-      "headline": "Israeli attack on UN troops raises questions over Syria mission",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss",
-      "published_at": "2026-12-17T00:24:27Z",
+      "id": "rss_b51c2479aadbe60f",
+      "headline": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+      "url": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria?traffic_source=rss",
+      "published_at": "2026-12-17T10:07:29Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -121,108 +133,25 @@
       ]
     },
     {
-      "id": "rss_c7567ca667566c23",
-      "headline": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
-      "published_at": "2026-12-17T00:00:00Z",
+      "id": "rss_58c792e5504193b1",
+      "headline": "Ukraine: Escalating fighting in the Donbas leads to a 'wave of evacuations'",
+      "url": "https://www.france24.com/en/europe/20261217-ukraine-fighting-donbas-wave-evacuations",
+      "published_at": "2026-12-17T10:54:03Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
       "record_kind": "discovery_article",
       "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
+      "source": "France 24",
       "tags": [
-        "IRAN",
-        "SAUDI_ARABIA"
+        "UKRAINE"
       ]
-    },
-    {
-      "id": "rss_6032a1f5196031bf",
-      "headline": "Malian armed forces rescue 18 Chinese hostages abducted from mines",
-      "url": "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines?traffic_source=rss",
-      "published_at": "2026-12-16T23:52:44Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
-      "tags": []
     },
     {
       "id": "rss_4ee927d1eb927cda",
       "headline": "Fragile coral reefs face mass bleaching as El Nino fuels ocean warming",
       "url": "https://www.france24.com/en/environment/20261217-coral-reefs-mass-bleaching-el-nino-ocean-warming",
       "published_at": "2026-12-17T02:00:14Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "France 24",
-      "tags": []
-    },
-    {
-      "id": "rss_cfaafca7ca9368d5",
-      "headline": "Hybrid war: 'we have to have consequences that matter to Russia', former CIA officer says",
-      "url": "https://www.france24.com/en/hybrid-war-we-have-to-have-consequences-that-matter-to-russia-former-cia-officer-says",
-      "published_at": "2026-12-16T20:52:44Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "France 24",
-      "tags": [
-        "RUSSIA"
-      ]
-    },
-    {
-      "id": "rss_c97b0f67427ede70",
-      "headline": "🔴 Israeli military 'inadvertently' hit UN post in Syria, killing four peacekeepers",
-      "url": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers",
-      "published_at": "2026-12-16T20:13:49Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "France 24",
-      "tags": [
-        "SYRIA"
-      ]
-    },
-    {
-      "id": "rss_97ecb8dc21bc99ef",
-      "headline": "How to fight a hybrid war? What's the answer to Russian disinformation and sabotage?",
-      "url": "https://www.france24.com/en/tv-shows/the-debate/20261216-how-to-fight-a-hybrid-war-what-s-the-answer-to-russian-disinformation-and-sabotage",
-      "published_at": "2026-12-16T19:28:22Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "France 24",
-      "tags": []
-    },
-    {
-      "id": "rss_8334d1be9c42a614",
-      "headline": "Is Europe ready to fight a hybrid war?",
-      "url": "https://www.france24.com/en/video/20261216-is-europe-ready-to-fight-a-hybrid-war",
-      "published_at": "2026-12-16T18:03:29Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "France 24",
-      "tags": []
-    },
-    {
-      "id": "rss_ccc4c1f8162c3a15",
-      "headline": "Shocking video of farmed Norwegian salmon prompts call for ban",
-      "url": "https://www.france24.com/en/video/20261216-shocking-video-of-farmed-norwegian-salmon-prompts-call-for-ban",
-      "published_at": "2026-12-16T17:16:50Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
