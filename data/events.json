@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-16T21:09:36Z",
-    "attempted_at": "2026-12-16T21:09:36Z",
+    "generated_at_utc": "2026-12-17T05:59:27Z",
+    "attempted_at": "2026-12-17T05:59:27Z",
     "provider": "RSS_FALLBACK",
     "status": "ok-fallback",
     "timespan": "6h",
@@ -16,10 +16,9 @@
       },
       {
         "name": "tripwire",
-        "status": "ok",
-        "fetched": 0,
-        "query_repaired": false,
-        "possibly_truncated": false
+        "status": "error",
+        "error": "rate_limited status=429",
+        "fetched": 0
       },
       {
         "name": "rss_fallback",
@@ -29,14 +28,14 @@
           {
             "outlet": "BBC News",
             "status": "ok",
-            "items": 27,
-            "kept": 2
+            "items": 28,
+            "kept": 1
           },
           {
             "outlet": "Al Jazeera",
             "status": "ok",
             "items": 25,
-            "kept": 4
+            "kept": 5
           },
           {
             "outlet": "France 24",
@@ -48,7 +47,7 @@
       }
     ],
     "fetched_articles": 12,
-    "previous_event_count": 120,
+    "previous_event_count": 11,
     "retained_previous": false,
     "date_semantics": "GDELT seendate is discovery time; publisher time is null unless supplied by publisher RSS.",
     "tagging": {
@@ -64,21 +63,6 @@
   },
   "events": [
     {
-      "id": "rss_26aef531266bb277",
-      "headline": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_campaign=rss&at_medium=RSS",
-      "published_at": "2026-12-16T07:38:40Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "BBC News",
-      "tags": [
-        "RWANDA"
-      ]
-    },
-    {
       "id": "rss_12c56a6641f2db16",
       "headline": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
       "url": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_campaign=rss&at_medium=RSS",
@@ -92,10 +76,10 @@
       "tags": []
     },
     {
-      "id": "rss_611fb4bbe864c4be",
-      "headline": "Conjoined babies die as Israeli restrictions delay Gaza evacuation",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss",
-      "published_at": "2026-12-16T18:53:17Z",
+      "id": "rss_6580e2b8d40c09ee",
+      "headline": "Iraq’s al-Zaidi wins support with bid to tackle corruption and armed groups",
+      "url": "https://www.aljazeera.com/news/2026/12/17/iraqs-al-zaidi-wins-support-with-bid-to-tackle-corruption-and-armed-groups?traffic_source=rss",
+      "published_at": "2026-12-17T05:31:23Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -103,14 +87,60 @@
       "evidence_status": "unreviewed",
       "source": "Al Jazeera",
       "tags": [
-        "ISRAEL"
+        "IRAQ"
       ]
     },
     {
-      "id": "rss_e36fae9cf0ce0212",
-      "headline": "Pentagon declines to deny reports of troop buildup at Guantanamo Bay",
-      "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay?traffic_source=rss",
-      "published_at": "2026-12-16T18:30:20Z",
+      "id": "rss_4f7505bf77117b74",
+      "headline": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
+      "url": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss",
+      "published_at": "2026-12-17T01:02:48Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "Al Jazeera",
+      "tags": [
+        "IRAQ"
+      ]
+    },
+    {
+      "id": "rss_c21e82b35801fefc",
+      "headline": "Israeli attack on UN troops raises questions over Syria mission",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss",
+      "published_at": "2026-12-17T00:24:27Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "Al Jazeera",
+      "tags": [
+        "SYRIA"
+      ]
+    },
+    {
+      "id": "rss_c7567ca667566c23",
+      "headline": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
+      "published_at": "2026-12-17T00:00:00Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "Al Jazeera",
+      "tags": [
+        "IRAN",
+        "SAUDI_ARABIA"
+      ]
+    },
+    {
+      "id": "rss_6032a1f5196031bf",
+      "headline": "Malian armed forces rescue 18 Chinese hostages abducted from mines",
+      "url": "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines?traffic_source=rss",
+      "published_at": "2026-12-16T23:52:44Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -120,34 +150,17 @@
       "tags": []
     },
     {
-      "id": "rss_1706736af8201b26",
-      "headline": "Updates: Israeli shelling of UN position in Syria kills four peacekeepers",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
-      "published_at": "2026-12-16T16:20:50Z",
+      "id": "rss_4ee927d1eb927cda",
+      "headline": "Fragile coral reefs face mass bleaching as El Nino fuels ocean warming",
+      "url": "https://www.france24.com/en/environment/20261217-coral-reefs-mass-bleaching-el-nino-ocean-warming",
+      "published_at": "2026-12-17T02:00:14Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
       "record_kind": "discovery_article",
       "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
-      "tags": [
-        "SYRIA"
-      ]
-    },
-    {
-      "id": "rss_b42b4b187bd12404",
-      "headline": "Israeli military ‘inadvertently’ fires on UN facility in southern Syria",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria-2?traffic_source=rss",
-      "published_at": "2026-12-16T15:42:52Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
-      "tags": [
-        "SYRIA"
-      ]
+      "source": "France 24",
+      "tags": []
     },
     {
       "id": "rss_cfaafca7ca9368d5",
