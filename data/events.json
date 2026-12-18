@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-18T05:30:09Z",
-    "attempted_at": "2026-12-18T05:30:09Z",
+    "generated_at_utc": "2026-12-18T12:54:23Z",
+    "attempted_at": "2026-12-18T12:54:23Z",
     "provider": "RSS_FALLBACK",
     "status": "ok-fallback",
     "timespan": "6h",
@@ -23,19 +23,19 @@
       {
         "name": "rss_fallback",
         "status": "ok",
-        "fetched": 6,
+        "fetched": 3,
         "feeds": [
           {
             "outlet": "BBC News",
             "status": "ok",
-            "items": 29,
-            "kept": 2
+            "items": 22,
+            "kept": 0
           },
           {
             "outlet": "Al Jazeera",
             "status": "ok",
             "items": 25,
-            "kept": 3
+            "kept": 2
           },
           {
             "outlet": "France 24",
@@ -46,8 +46,8 @@
         ]
       }
     ],
-    "fetched_articles": 6,
-    "previous_event_count": 8,
+    "fetched_articles": 3,
+    "previous_event_count": 6,
     "retained_previous": false,
     "date_semantics": "GDELT seendate is discovery time; publisher time is null unless supplied by publisher RSS.",
     "tagging": {
@@ -63,36 +63,10 @@
   },
   "events": [
     {
-      "id": "rss_d8ed2e4308ae8496",
-      "headline": "Pilots were warned of bad weather before fatal Florida jet crash",
-      "url": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_campaign=rss&at_medium=RSS",
-      "published_at": "2026-12-17T13:52:29Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "BBC News",
-      "tags": []
-    },
-    {
-      "id": "rss_58d84861a04c75d4",
-      "headline": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
-      "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_campaign=rss&at_medium=RSS",
-      "published_at": "2026-12-17T07:58:48Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "BBC News",
-      "tags": []
-    },
-    {
-      "id": "rss_e947a187dbedac0b",
-      "headline": "Cuba strengthens defences as US military pressure mounts",
-      "url": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts?traffic_source=rss",
-      "published_at": "2026-12-18T03:46:28Z",
+      "id": "rss_d6bd0d573357fd44",
+      "headline": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
+      "url": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss",
+      "published_at": "2026-12-18T12:30:46Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -100,14 +74,15 @@
       "evidence_status": "unreviewed",
       "source": "Al Jazeera",
       "tags": [
-        "CUBA"
+        "RUSSIA",
+        "UKRAINE"
       ]
     },
     {
-      "id": "rss_3b7adc77c943949f",
-      "headline": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
-      "published_at": "2026-12-18T00:00:00Z",
+      "id": "rss_eee88a98d070e82f",
+      "headline": "Freed captive leaves Israel, citing ‘civil war’ and ‘hatred’",
+      "url": "https://www.aljazeera.com/news/2026/12/18/freed-captive-leaves-israel-citing-civil-war-and?traffic_source=rss",
+      "published_at": "2026-12-18T12:06:21Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -115,27 +90,14 @@
       "evidence_status": "unreviewed",
       "source": "Al Jazeera",
       "tags": [
-        "IRAN"
+        "ISRAEL"
       ]
     },
     {
-      "id": "rss_c66bfe60f30548a3",
-      "headline": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
-      "url": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
-      "published_at": "2026-12-17T20:27:04Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
-      "tags": []
-    },
-    {
-      "id": "rss_02a4263cc6c89682",
-      "headline": "DR Congo: Uvira residents face growing disruption as fighting escalates",
-      "url": "https://www.france24.com/en/video/20261217-dr-congo-uvira-residents-face-growing-disruption-as-fighting-escalates",
-      "published_at": "2026-12-17T15:51:49Z",
+      "id": "rss_60661d3abd177243",
+      "headline": "Ukraine: Raving in the face of war",
+      "url": "https://www.france24.com/en/tv-shows/reporters/20261218-ukraine-raving-in-the-face-of-war",
+      "published_at": "2026-12-18T09:26:18Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -143,7 +105,7 @@
       "evidence_status": "unreviewed",
       "source": "France 24",
       "tags": [
-        "DEMOCRATIC_REPUBLIC_OF_CONGO"
+        "UKRAINE"
       ]
     }
   ]
