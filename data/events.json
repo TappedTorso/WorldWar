@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-19T21:25:13Z",
-    "attempted_at": "2026-12-19T21:25:13Z",
+    "generated_at_utc": "2026-12-20T05:11:28Z",
+    "attempted_at": "2026-12-20T05:11:28Z",
     "provider": "RSS_FALLBACK",
     "status": "ok-fallback",
     "timespan": "6h",
@@ -15,38 +15,39 @@
       },
       {
         "name": "tripwire",
-        "status": "error",
-        "error": "rate_limited status=429",
-        "fetched": 0
+        "status": "ok",
+        "fetched": 0,
+        "query_repaired": false,
+        "possibly_truncated": false
       },
       {
         "name": "rss_fallback",
         "status": "ok",
-        "fetched": 10,
+        "fetched": 13,
         "feeds": [
           {
             "outlet": "BBC News",
             "status": "ok",
-            "items": 22,
+            "items": 23,
             "kept": 1
           },
           {
             "outlet": "Al Jazeera",
             "status": "ok",
             "items": 25,
-            "kept": 3
+            "kept": 5
           },
           {
             "outlet": "France 24",
             "status": "ok",
             "items": 24,
-            "kept": 6
+            "kept": 7
           }
         ]
       }
     ],
-    "fetched_articles": 10,
-    "previous_event_count": 65,
+    "fetched_articles": 13,
+    "previous_event_count": 10,
     "retained_previous": false,
     "date_semantics": "GDELT seendate is discovery time; publisher time is null unless supplied by publisher RSS.",
     "tagging": {
@@ -75,6 +76,60 @@
       "tags": []
     },
     {
+      "id": "rss_644b809a54eee8a9",
+      "headline": "Can a US military aircraft sale to Libya unite its rival forces?",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
+      "published_at": "2026-12-20T02:47:23Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "Al Jazeera",
+      "tags": []
+    },
+    {
+      "id": "rss_a3d901e6b0e49d81",
+      "headline": "Why are US servicemen leaving the military?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
+      "published_at": "2026-12-20T01:12:41Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "Al Jazeera",
+      "tags": []
+    },
+    {
+      "id": "rss_d821d2248de94085",
+      "headline": "Cuban president warns of ‘Hell on Earth’ if US invades",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
+      "published_at": "2026-12-20T00:05:33Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "Al Jazeera",
+      "tags": []
+    },
+    {
+      "id": "rss_6f60e5742801262f",
+      "headline": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+      "published_at": "2026-12-20T00:00:26Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "Al Jazeera",
+      "tags": [
+        "IRAN"
+      ]
+    },
+    {
       "id": "rss_1dc4d457724d3451",
       "headline": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
       "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
@@ -90,33 +145,18 @@
       ]
     },
     {
-      "id": "rss_3946919c35a4b265",
-      "headline": "Houthis claim strikes on Saudi power stations, urge port evacuations",
-      "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
-      "published_at": "2026-12-19T20:02:06Z",
+      "id": "rss_835963c536ea207e",
+      "headline": "Raving in the face of war: Inside Ukraine’s wartime techno scene",
+      "url": "https://www.france24.com/en/video/20261219-raving-in-the-face-of-war-inside-ukraine-s-wartime-techno-scene",
+      "published_at": "2026-12-19T22:56:56Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
       "record_kind": "discovery_article",
       "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
+      "source": "France 24",
       "tags": [
-        "SAUDI_ARABIA"
-      ]
-    },
-    {
-      "id": "rss_216b8a7700e7a0c4",
-      "headline": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
-      "url": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
-      "published_at": "2026-12-19T13:33:31Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
-      "tags": [
-        "ISRAEL"
+        "UKRAINE"
       ]
     },
     {
