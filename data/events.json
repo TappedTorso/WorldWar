@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-20T05:11:28Z",
-    "attempted_at": "2026-12-20T05:11:28Z",
+    "generated_at_utc": "2026-12-20T12:28:29Z",
+    "attempted_at": "2026-12-20T12:28:29Z",
     "provider": "RSS_FALLBACK",
     "status": "ok-fallback",
     "timespan": "6h",
@@ -9,9 +9,10 @@
     "streams": [
       {
         "name": "core",
-        "status": "error",
-        "error": "rate_limited status=429",
-        "fetched": 0
+        "status": "ok",
+        "fetched": 0,
+        "query_repaired": true,
+        "possibly_truncated": false
       },
       {
         "name": "tripwire",
@@ -23,31 +24,31 @@
       {
         "name": "rss_fallback",
         "status": "ok",
-        "fetched": 13,
+        "fetched": 9,
         "feeds": [
           {
             "outlet": "BBC News",
             "status": "ok",
-            "items": 23,
+            "items": 24,
             "kept": 1
           },
           {
             "outlet": "Al Jazeera",
             "status": "ok",
             "items": 25,
-            "kept": 5
+            "kept": 3
           },
           {
             "outlet": "France 24",
             "status": "ok",
             "items": 24,
-            "kept": 7
+            "kept": 5
           }
         ]
       }
     ],
-    "fetched_articles": 13,
-    "previous_event_count": 10,
+    "fetched_articles": 9,
+    "previous_event_count": 13,
     "retained_previous": false,
     "date_semantics": "GDELT seendate is discovery time; publisher time is null unless supplied by publisher RSS.",
     "tagging": {
@@ -76,49 +77,10 @@
       "tags": []
     },
     {
-      "id": "rss_644b809a54eee8a9",
-      "headline": "Can a US military aircraft sale to Libya unite its rival forces?",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
-      "published_at": "2026-12-20T02:47:23Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
-      "tags": []
-    },
-    {
-      "id": "rss_a3d901e6b0e49d81",
-      "headline": "Why are US servicemen leaving the military?",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
-      "published_at": "2026-12-20T01:12:41Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
-      "tags": []
-    },
-    {
-      "id": "rss_d821d2248de94085",
-      "headline": "Cuban president warns of ‘Hell on Earth’ if US invades",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
-      "published_at": "2026-12-20T00:05:33Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
-      "tags": []
-    },
-    {
-      "id": "rss_6f60e5742801262f",
-      "headline": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
-      "published_at": "2026-12-20T00:00:26Z",
+      "id": "rss_f0c5ebd315fed06d",
+      "headline": "War and poverty put pregnant women’s lives at risk in Yemen",
+      "url": "https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen?traffic_source=rss",
+      "published_at": "2026-12-20T10:01:03Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -126,14 +88,14 @@
       "evidence_status": "unreviewed",
       "source": "Al Jazeera",
       "tags": [
-        "IRAN"
+        "YEMEN"
       ]
     },
     {
-      "id": "rss_1dc4d457724d3451",
-      "headline": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
-      "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
-      "published_at": "2026-12-19T20:56:48Z",
+      "id": "rss_b6ac6204695273e9",
+      "headline": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+      "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
+      "published_at": "2026-12-20T09:24:33Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -141,7 +103,80 @@
       "evidence_status": "unreviewed",
       "source": "Al Jazeera",
       "tags": [
-        "CUBA"
+        "SAUDI_ARABIA"
+      ]
+    },
+    {
+      "id": "rss_5deca3aceee4fc25",
+      "headline": "Rhetoric vs reality: Israel’s new PR offensive",
+      "url": "https://www.aljazeera.com/video/the-listening-post/2026/12/20/rhetoric-vs-reality-israels-new-pr-offensive?traffic_source=rss",
+      "published_at": "2026-12-20T09:08:59Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "Al Jazeera",
+      "tags": [
+        "ISRAEL"
+      ]
+    },
+    {
+      "id": "rss_006ef8b641ad7381",
+      "headline": "War in Ukraine: Russian drones have turned Kramatorsk into a kill zone",
+      "url": "https://www.france24.com/en/war-in-ukraine-russian-drones-have-turned-kramatorsk-into-a-kill-zone",
+      "published_at": "2026-12-20T10:14:56Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "France 24",
+      "tags": [
+        "UKRAINE"
+      ]
+    },
+    {
+      "id": "rss_f289321b52081f8b",
+      "headline": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+      "url": "https://www.france24.com/en/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea",
+      "published_at": "2026-12-20T10:02:02Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "France 24",
+      "tags": [
+        "RUSSIA"
+      ]
+    },
+    {
+      "id": "rss_492336f45b1b81d9",
+      "headline": "Russian drones turn Ukrainian city into kill zone",
+      "url": "https://www.france24.com/en/russian-drones-turn-ukrainian-city-into-kill-zone",
+      "published_at": "2026-12-20T08:11:49Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "France 24",
+      "tags": []
+    },
+    {
+      "id": "rss_bab5814a8a41604a",
+      "headline": "'Some People' collective keeps culture alive in Kharkiv despite the war",
+      "url": "https://www.france24.com/en/europe/20261220-kharkiv-some-people-collective-raving-culture-war-ukraine",
+      "published_at": "2026-12-20T05:43:51Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "France 24",
+      "tags": [
+        "UKRAINE"
       ]
     },
     {
@@ -156,92 +191,6 @@
       "evidence_status": "unreviewed",
       "source": "France 24",
       "tags": [
-        "UKRAINE"
-      ]
-    },
-    {
-      "id": "rss_76e58dd9300a6bc0",
-      "headline": "US says Somali refugees without permanent residence can be deported",
-      "url": "https://www.france24.com/en/us-says-somali-refugees-without-permanent-residence-can-be-deported",
-      "published_at": "2026-12-19T16:22:53Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "France 24",
-      "tags": []
-    },
-    {
-      "id": "rss_6d0070b6c48f224f",
-      "headline": "War in Gaza: Displaced families face flooding and risk of disease",
-      "url": "https://www.france24.com/en/displaced-families-face-flooding-and-risk-of-disease-in-gaza",
-      "published_at": "2026-12-19T14:03:30Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "France 24",
-      "tags": []
-    },
-    {
-      "id": "rss_858f356960f985f8",
-      "headline": "EU chief condemns 'Russian drone attacks' on commercial vessels in Romanian waters",
-      "url": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters",
-      "published_at": "2026-12-19T13:42:54Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "France 24",
-      "tags": []
-    },
-    {
-      "id": "rss_3050a938639f6e93",
-      "headline": "Hamas accuses Israel's Eisenkot of 'blatant disregard' for Gaza ceasefire",
-      "url": "https://www.france24.com/en/middle-east/20261219-hamas-accuses-israel-s-eisenkot-of-blatant-disregard-for-gaza-ceasefire",
-      "published_at": "2026-12-19T13:03:35Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "France 24",
-      "tags": [
-        "ISRAEL"
-      ]
-    },
-    {
-      "id": "rss_06be18c4abf029ec",
-      "headline": "Foreign fighters in the Russia-Ukraine war: Colombian soldiers train in Ukraine",
-      "url": "https://www.france24.com/en/foreign-fighters-in-the-russia-ukraine-war-colombian-soldiers-train-in-ukraine",
-      "published_at": "2026-12-19T11:10:31Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "France 24",
-      "tags": [
-        "RUSSIA",
-        "UKRAINE"
-      ]
-    },
-    {
-      "id": "rss_3c427d54976cfb2e",
-      "headline": "War in Ukraine: Misleading jobs lure Southeast Asians to Russia's front lines",
-      "url": "https://www.france24.com/en/war-in-ukraine-misleading-jobs-lure-southeast-asians-to-russia-s-front-lines",
-      "published_at": "2026-12-19T11:04:31Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "France 24",
-      "tags": [
-        "RUSSIA",
         "UKRAINE"
       ]
     }
