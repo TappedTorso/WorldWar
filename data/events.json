@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-20T12:28:29Z",
-    "attempted_at": "2026-12-20T12:28:29Z",
+    "generated_at_utc": "2026-12-20T21:42:17Z",
+    "attempted_at": "2026-12-20T21:42:17Z",
     "provider": "RSS_FALLBACK",
     "status": "ok-fallback",
     "timespan": "6h",
@@ -9,46 +9,44 @@
     "streams": [
       {
         "name": "core",
-        "status": "ok",
-        "fetched": 0,
-        "query_repaired": true,
-        "possibly_truncated": false
+        "status": "error",
+        "error": "rate_limited status=429",
+        "fetched": 0
       },
       {
         "name": "tripwire",
-        "status": "ok",
-        "fetched": 0,
-        "query_repaired": false,
-        "possibly_truncated": false
+        "status": "error",
+        "error": "rate_limited status=429",
+        "fetched": 0
       },
       {
         "name": "rss_fallback",
         "status": "ok",
-        "fetched": 9,
+        "fetched": 10,
         "feeds": [
           {
             "outlet": "BBC News",
             "status": "ok",
-            "items": 24,
-            "kept": 1
+            "items": 22,
+            "kept": 0
           },
           {
             "outlet": "Al Jazeera",
             "status": "ok",
             "items": 25,
-            "kept": 3
+            "kept": 6
           },
           {
             "outlet": "France 24",
             "status": "ok",
             "items": 24,
-            "kept": 5
+            "kept": 4
           }
         ]
       }
     ],
-    "fetched_articles": 9,
-    "previous_event_count": 13,
+    "fetched_articles": 10,
+    "previous_event_count": 9,
     "retained_previous": false,
     "date_semantics": "GDELT seendate is discovery time; publisher time is null unless supplied by publisher RSS.",
     "tagging": {
@@ -64,23 +62,23 @@
   },
   "events": [
     {
-      "id": "rss_c2e51f8e41bfd7a6",
-      "headline": "US says thousands of Somali refugees could be deported",
-      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_campaign=rss&at_medium=RSS",
-      "published_at": "2026-12-19T07:27:23Z",
+      "id": "rss_757914606effb522",
+      "headline": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
+      "published_at": "2026-12-20T20:47:08Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
       "record_kind": "discovery_article",
       "evidence_status": "unreviewed",
-      "source": "BBC News",
+      "source": "Al Jazeera",
       "tags": []
     },
     {
-      "id": "rss_f0c5ebd315fed06d",
-      "headline": "War and poverty put pregnant women’s lives at risk in Yemen",
-      "url": "https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen?traffic_source=rss",
-      "published_at": "2026-12-20T10:01:03Z",
+      "id": "rss_28bf436d8f24c013",
+      "headline": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
+      "published_at": "2026-12-20T17:39:17Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -88,14 +86,14 @@
       "evidence_status": "unreviewed",
       "source": "Al Jazeera",
       "tags": [
-        "YEMEN"
+        "DEMOCRATIC_REPUBLIC_OF_CONGO"
       ]
     },
     {
-      "id": "rss_b6ac6204695273e9",
-      "headline": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
-      "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
-      "published_at": "2026-12-20T09:24:33Z",
+      "id": "rss_f9af39432e2ae32c",
+      "headline": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+      "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
+      "published_at": "2026-12-20T16:46:28Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -103,14 +101,28 @@
       "evidence_status": "unreviewed",
       "source": "Al Jazeera",
       "tags": [
-        "SAUDI_ARABIA"
+        "RUSSIA",
+        "UKRAINE"
       ]
     },
     {
-      "id": "rss_5deca3aceee4fc25",
-      "headline": "Rhetoric vs reality: Israel’s new PR offensive",
-      "url": "https://www.aljazeera.com/video/the-listening-post/2026/12/20/rhetoric-vs-reality-israels-new-pr-offensive?traffic_source=rss",
-      "published_at": "2026-12-20T09:08:59Z",
+      "id": "rss_f866bbab4f4e6986",
+      "headline": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
+      "url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
+      "published_at": "2026-12-20T15:55:49Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "Al Jazeera",
+      "tags": []
+    },
+    {
+      "id": "rss_7b58fe4596c22070",
+      "headline": "Cuba warns against US invasion: Will Trump topple its communist government?",
+      "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
+      "published_at": "2026-12-20T15:29:28Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -118,7 +130,52 @@
       "evidence_status": "unreviewed",
       "source": "Al Jazeera",
       "tags": [
-        "ISRAEL"
+        "CUBA"
+      ]
+    },
+    {
+      "id": "rss_7e458e6d85a48ee6",
+      "headline": "Trump’s Iran dilemma: Is ‘no war, no peace’ working?",
+      "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss",
+      "published_at": "2026-12-20T15:16:10Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "Al Jazeera",
+      "tags": [
+        "IRAN"
+      ]
+    },
+    {
+      "id": "rss_77cc1c0f8169b74f",
+      "headline": "Drone strikes kill dozens in Sudan displacement camp, UN says",
+      "url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
+      "published_at": "2026-12-20T17:53:47Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "France 24",
+      "tags": [
+        "SUDAN"
+      ]
+    },
+    {
+      "id": "rss_23d44622817c455a",
+      "headline": "Ukraine stages new attack on Crimea bridge ahead of end-of-year ceasefires",
+      "url": "https://www.france24.com/en/europe/20261220-ukraine-stages-new-attack-on-crimea-bridge",
+      "published_at": "2026-12-20T10:45:35Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "France 24",
+      "tags": [
+        "UKRAINE"
       ]
     },
     {
@@ -149,49 +206,6 @@
       "source": "France 24",
       "tags": [
         "RUSSIA"
-      ]
-    },
-    {
-      "id": "rss_492336f45b1b81d9",
-      "headline": "Russian drones turn Ukrainian city into kill zone",
-      "url": "https://www.france24.com/en/russian-drones-turn-ukrainian-city-into-kill-zone",
-      "published_at": "2026-12-20T08:11:49Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "France 24",
-      "tags": []
-    },
-    {
-      "id": "rss_bab5814a8a41604a",
-      "headline": "'Some People' collective keeps culture alive in Kharkiv despite the war",
-      "url": "https://www.france24.com/en/europe/20261220-kharkiv-some-people-collective-raving-culture-war-ukraine",
-      "published_at": "2026-12-20T05:43:51Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "France 24",
-      "tags": [
-        "UKRAINE"
-      ]
-    },
-    {
-      "id": "rss_835963c536ea207e",
-      "headline": "Raving in the face of war: Inside Ukraine’s wartime techno scene",
-      "url": "https://www.france24.com/en/video/20261219-raving-in-the-face-of-war-inside-ukraine-s-wartime-techno-scene",
-      "published_at": "2026-12-19T22:56:56Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "France 24",
-      "tags": [
-        "UKRAINE"
       ]
     }
   ]
