@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-21T05:48:30Z",
-    "attempted_at": "2026-12-21T05:48:30Z",
+    "generated_at_utc": "2026-12-21T15:36:50Z",
+    "attempted_at": "2026-12-21T15:36:50Z",
     "provider": "RSS_FALLBACK",
     "status": "ok-fallback",
     "timespan": "6h",
@@ -9,10 +9,9 @@
     "streams": [
       {
         "name": "core",
-        "status": "ok",
-        "fetched": 0,
-        "query_repaired": true,
-        "possibly_truncated": false
+        "status": "error",
+        "error": "rate_limited status=429",
+        "fetched": 0
       },
       {
         "name": "tripwire",
@@ -23,31 +22,31 @@
       {
         "name": "rss_fallback",
         "status": "ok",
-        "fetched": 9,
+        "fetched": 14,
         "feeds": [
           {
             "outlet": "BBC News",
             "status": "ok",
-            "items": 22,
-            "kept": 2
+            "items": 32,
+            "kept": 5
           },
           {
             "outlet": "Al Jazeera",
             "status": "ok",
             "items": 25,
-            "kept": 4
+            "kept": 2
           },
           {
             "outlet": "France 24",
             "status": "ok",
             "items": 24,
-            "kept": 3
+            "kept": 7
           }
         ]
       }
     ],
-    "fetched_articles": 9,
-    "previous_event_count": 10,
+    "fetched_articles": 14,
+    "previous_event_count": 9,
     "retained_previous": false,
     "date_semantics": "GDELT seendate is discovery time; publisher time is null unless supplied by publisher RSS.",
     "tagging": {
@@ -62,21 +61,6 @@
     }
   },
   "events": [
-    {
-      "id": "rss_caab8b93615c6f81",
-      "headline": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-      "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_campaign=rss&at_medium=RSS",
-      "published_at": "2026-12-20T21:06:14Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "BBC News",
-      "tags": [
-        "SAUDI_ARABIA"
-      ]
-    },
     {
       "id": "rss_a87249bff61dbd67",
       "headline": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
@@ -93,96 +77,111 @@
       ]
     },
     {
-      "id": "rss_dc62b3888f3d870b",
-      "headline": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
-      "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
-      "published_at": "2026-12-21T04:34:18Z",
+      "id": "rss_caab8b93615c6f81",
+      "headline": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+      "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_campaign=rss&at_medium=RSS",
+      "published_at": "2026-12-21T09:28:34Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
       "record_kind": "discovery_article",
       "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
-      "tags": []
-    },
-    {
-      "id": "rss_3ee55328289bc52e",
-      "headline": "Saudi-led coalition releases video of Houthi missile interceptions",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
-      "published_at": "2026-12-21T02:25:07Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
+      "source": "BBC News",
       "tags": [
         "SAUDI_ARABIA"
       ]
     },
     {
-      "id": "rss_31721115eaa4a358",
-      "headline": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
-      "published_at": "2026-12-21T00:00:00Z",
+      "id": "rss_386650a5435eba8c",
+      "headline": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_campaign=rss&at_medium=RSS",
+      "published_at": "2026-12-21T05:29:11Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
       "record_kind": "discovery_article",
       "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
+      "source": "BBC News",
       "tags": [
-        "IRAN"
+        "DEMOCRATIC_REPUBLIC_OF_CONGO"
       ]
     },
     {
-      "id": "rss_757914606effb522",
-      "headline": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
-      "published_at": "2026-12-20T20:47:08Z",
+      "id": "rss_47bcb8a42f0d7072",
+      "headline": "When Frankie Valli was awarded a star on Hollywood Walk of Fame",
+      "url": "https://www.bbc.co.uk/news/videos/ckn887pp9090o?at_campaign=rss&at_medium=RSS",
+      "published_at": "2026-12-21T12:31:25Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
       "record_kind": "discovery_article",
       "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
+      "source": "BBC News",
       "tags": []
     },
     {
-      "id": "rss_77cc1c0f8169b74f",
-      "headline": "Drone strikes kill dozens in Sudan displacement camp, UN says",
-      "url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
-      "published_at": "2026-12-20T17:53:47Z",
+      "id": "rss_d65fa7e5f4cfd450",
+      "headline": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
+      "url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_campaign=rss&at_medium=RSS",
+      "published_at": "2026-12-21T06:24:40Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
       "record_kind": "discovery_article",
       "evidence_status": "unreviewed",
-      "source": "France 24",
+      "source": "BBC News",
       "tags": [
-        "SUDAN"
+        "INDIA"
       ]
     },
     {
-      "id": "rss_23d44622817c455a",
-      "headline": "Ukraine stages new attack on Crimea bridge ahead of end-of-year ceasefires",
-      "url": "https://www.france24.com/en/europe/20261220-ukraine-stages-new-attack-on-crimea-bridge",
-      "published_at": "2026-12-20T10:45:35Z",
+      "id": "rss_0590049c18c06481",
+      "headline": "Football match in Benin halted after swarm of bees invades pitch",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/football-match-in-benin-halted-after-swarm-of-bees-invades-pitch?traffic_source=rss",
+      "published_at": "2026-12-21T14:01:14Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
       "record_kind": "discovery_article",
       "evidence_status": "unreviewed",
-      "source": "France 24",
+      "source": "Al Jazeera",
       "tags": [
-        "UKRAINE"
+        "BENIN"
       ]
     },
     {
-      "id": "rss_006ef8b641ad7381",
-      "headline": "War in Ukraine: Russian drones have turned Kramatorsk into a kill zone",
-      "url": "https://www.france24.com/en/war-in-ukraine-russian-drones-have-turned-kramatorsk-into-a-kill-zone",
-      "published_at": "2026-12-20T10:14:56Z",
+      "id": "rss_f5fc6c5af73a4842",
+      "headline": "North Korea’s growing nuclear and missile arsenal, visualised",
+      "url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss",
+      "published_at": "2026-12-21T12:12:28Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "Al Jazeera",
+      "tags": [
+        "NORTH_KOREA"
+      ]
+    },
+    {
+      "id": "rss_097b179cab6bfec2",
+      "headline": "Saddam Haftar takes over from his father as head of eastern Libya's military",
+      "url": "https://www.france24.com/en/middle-east/20261221-saddam-haftar-takes-over-from-his-father-as-head-of-eastern-libya-s-military",
+      "published_at": "2026-12-21T14:01:14Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "France 24",
+      "tags": []
+    },
+    {
+      "id": "rss_ad8cde063f48e697",
+      "headline": "France's Barrot steps into Gaza to deliver aid in first for a foreign minister since war",
+      "url": "https://www.france24.com/en/middle-east/20261221-france-barrot-steps-into-gaza-to-deliver-aid-in-first-for-foreign-minister-since-war",
+      "published_at": "2026-12-21T13:47:40Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -190,7 +189,78 @@
       "evidence_status": "unreviewed",
       "source": "France 24",
       "tags": [
-        "UKRAINE"
+        "FRANCE"
+      ]
+    },
+    {
+      "id": "rss_2ecccf2756c866a2",
+      "headline": "Iranian teen becomes symbol of defiance after pitch invasion",
+      "url": "https://www.france24.com/en/iranian-teen-becomes-symbol-of-defiance-after-pitch-invasion",
+      "published_at": "2026-12-21T13:31:00Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "France 24",
+      "tags": []
+    },
+    {
+      "id": "rss_50127d2083a82fc9",
+      "headline": "France's Barrot first FM to enter Gaza since war",
+      "url": "https://www.france24.com/en/video/20261221-france-s-barrot-first-fm-to-enter-gaza-since-war",
+      "published_at": "2026-12-21T11:18:34Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "France 24",
+      "tags": [
+        "FRANCE"
+      ]
+    },
+    {
+      "id": "rss_18197c2e0b3b2435",
+      "headline": "France's Barrot says enters Gaza briefly, first foreign minister since war",
+      "url": "https://www.france24.com/en/france/20261221-france-s-barrot-says-enters-gaza-briefly-first-foreign-minister-since-war",
+      "published_at": "2026-12-21T09:45:32Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "France 24",
+      "tags": [
+        "FRANCE"
+      ]
+    },
+    {
+      "id": "rss_b634b7fc6823352a",
+      "headline": "French school pupils volunteering on Israeli military bases, investigation finds",
+      "url": "https://www.france24.com/en/french-school-pupils-volunteering-on-israeli-military-bases-investigation-finds",
+      "published_at": "2026-12-21T09:23:40Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "France 24",
+      "tags": []
+    },
+    {
+      "id": "rss_854d27f8460d6d52",
+      "headline": "🔴 Live: France's Barrot enters Gaza briefly in a first for a foreign minister since war",
+      "url": "https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise",
+      "published_at": "2026-12-21T08:49:30Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "France 24",
+      "tags": [
+        "LEBANON"
       ]
     }
   ]
