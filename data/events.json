@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-23T06:09:04Z",
-    "attempted_at": "2026-12-23T06:09:04Z",
+    "generated_at_utc": "2026-12-23T13:56:46Z",
+    "attempted_at": "2026-12-23T13:56:46Z",
     "provider": "RSS_FALLBACK",
     "status": "ok-fallback",
     "timespan": "6h",
@@ -9,45 +9,45 @@
     "streams": [
       {
         "name": "core",
+        "status": "ok",
+        "fetched": 0,
+        "query_repaired": true,
+        "possibly_truncated": false
+      },
+      {
+        "name": "tripwire",
         "status": "error",
         "error": "rate_limited status=429",
         "fetched": 0
       },
       {
-        "name": "tripwire",
-        "status": "ok",
-        "fetched": 0,
-        "query_repaired": false,
-        "possibly_truncated": false
-      },
-      {
         "name": "rss_fallback",
         "status": "ok",
-        "fetched": 17,
+        "fetched": 19,
         "feeds": [
           {
             "outlet": "BBC News",
             "status": "ok",
-            "items": 35,
-            "kept": 9
+            "items": 26,
+            "kept": 5
           },
           {
             "outlet": "Al Jazeera",
             "status": "ok",
             "items": 25,
-            "kept": 5
+            "kept": 6
           },
           {
             "outlet": "France 24",
             "status": "ok",
             "items": 24,
-            "kept": 3
+            "kept": 8
           }
         ]
       }
     ],
-    "fetched_articles": 17,
-    "previous_event_count": 120,
+    "fetched_articles": 19,
+    "previous_event_count": 17,
     "retained_previous": false,
     "date_semantics": "GDELT seendate is discovery time; publisher time is null unless supplied by publisher RSS.",
     "tagging": {
@@ -66,7 +66,7 @@
       "id": "rss_fe594be57f76d838",
       "headline": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
       "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_campaign=rss&at_medium=RSS",
-      "published_at": "2026-12-23T02:16:02Z",
+      "published_at": "2026-12-23T10:59:03Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -79,9 +79,9 @@
     },
     {
       "id": "rss_c63a0a3f2f753607",
-      "headline": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+      "headline": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
       "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_campaign=rss&at_medium=RSS",
-      "published_at": "2026-12-23T03:54:52Z",
+      "published_at": "2026-12-23T13:37:26Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -124,60 +124,6 @@
       ]
     },
     {
-      "id": "rss_864762ee154602d8",
-      "headline": "Beirut port blast judge issues new arrest warrants for former senior officials",
-      "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_campaign=rss&at_medium=RSS",
-      "published_at": "2026-12-21T17:38:19Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "BBC News",
-      "tags": []
-    },
-    {
-      "id": "rss_6970d1acb023a9cb",
-      "headline": "US passes bill to ban prediction market bets on death and war",
-      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_campaign=rss&at_medium=RSS",
-      "published_at": "2026-12-22T02:55:57Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "BBC News",
-      "tags": []
-    },
-    {
-      "id": "rss_47bcb8a42f0d7072",
-      "headline": "When Frankie Valli was awarded a star on Hollywood Walk of Fame",
-      "url": "https://www.bbc.co.uk/news/videos/ckn887pp9090o?at_campaign=rss&at_medium=RSS",
-      "published_at": "2026-12-21T12:31:25Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "BBC News",
-      "tags": []
-    },
-    {
-      "id": "rss_d65fa7e5f4cfd450",
-      "headline": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
-      "url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_campaign=rss&at_medium=RSS",
-      "published_at": "2026-12-21T06:24:40Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "BBC News",
-      "tags": [
-        "INDIA"
-      ]
-    },
-    {
       "id": "rss_c4f165509716ea4f",
       "headline": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
       "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_campaign=rss&at_medium=RSS",
@@ -191,25 +137,10 @@
       "tags": []
     },
     {
-      "id": "rss_410ad6b1677cb442",
-      "headline": "Germany arrests 2 Latvians over alleged arson plot against drone parts firm",
-      "url": "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm?traffic_source=rss",
-      "published_at": "2026-12-23T05:14:58Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
-      "tags": [
-        "GERMANY"
-      ]
-    },
-    {
-      "id": "rss_9afa1bd91fefa0b8",
-      "headline": "US says all Somali refugees must leave by February 15 or face deportation",
-      "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
-      "published_at": "2026-12-23T04:54:18Z",
+      "id": "rss_e06316a9ff88eaf7",
+      "headline": "Kenya’s all-female biker group raise road safety awareness",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/kenyas-all-female-biker-group-raise-road-safety-awareness?traffic_source=rss",
+      "published_at": "2026-12-23T13:21:50Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -219,26 +150,23 @@
       "tags": []
     },
     {
-      "id": "rss_33aa4ce00b051802",
-      "headline": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
-      "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
-      "published_at": "2026-12-23T00:18:25Z",
+      "id": "rss_9d898c6c14c3e752",
+      "headline": "Cooper Flagg leads Mavericks past Warriors as Stephen Curry misses out",
+      "url": "https://www.aljazeera.com/sports/2026/12/23/cooper-flagg-leads-mavericks-past-warriors-as-stephen-curry-misses-out?traffic_source=rss",
+      "published_at": "2026-12-23T13:10:46Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
       "record_kind": "discovery_article",
       "evidence_status": "unreviewed",
       "source": "Al Jazeera",
-      "tags": [
-        "RUSSIA",
-        "UKRAINE"
-      ]
+      "tags": []
     },
     {
-      "id": "rss_0a0abff074cea4d6",
-      "headline": "Iran war live: Trump says US has ‘no immediate plan’ on Iran",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-      "published_at": "2026-12-23T00:00:00Z",
+      "id": "rss_83f9fd2d978f3e5a",
+      "headline": "Are the US and Israel shifting strategy in the war on Iran?",
+      "url": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss",
+      "published_at": "2026-12-23T10:07:28Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -247,15 +175,14 @@
       "source": "Al Jazeera",
       "tags": [
         "IRAN",
-        "IRAQ",
-        "IRGC"
+        "ISRAEL"
       ]
     },
     {
-      "id": "rss_1007da4798cca7a3",
-      "headline": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
-      "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
-      "published_at": "2026-12-22T22:36:31Z",
+      "id": "rss_a8bbcfcfd3131679",
+      "headline": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
+      "published_at": "2026-12-23T09:22:23Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -263,7 +190,108 @@
       "evidence_status": "unreviewed",
       "source": "Al Jazeera",
       "tags": [
-        "SAUDI_ARABIA"
+        "UKRAINE"
+      ]
+    },
+    {
+      "id": "rss_00c801adc3478ee2",
+      "headline": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
+      "published_at": "2026-12-23T07:55:25Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "Al Jazeera",
+      "tags": [
+        "IRAN"
+      ]
+    },
+    {
+      "id": "rss_0e5c82cca33d3b54",
+      "headline": "US military kills two people in strike on alleged drug boat in Caribbean",
+      "url": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
+      "published_at": "2026-12-23T06:49:52Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "Al Jazeera",
+      "tags": []
+    },
+    {
+      "id": "rss_fe0e27a8bf9c87c1",
+      "headline": "Ukraine: Volunteers evacuate residents from 'fortress belt' cities",
+      "url": "https://www.france24.com/en/tv-shows/the-observers/20261223-ukraine-volunteers-evacuate-residents-from-fortress-belt-cities",
+      "published_at": "2026-12-23T12:03:51Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "France 24",
+      "tags": [
+        "UKRAINE"
+      ]
+    },
+    {
+      "id": "rss_45bb2463faf49f75",
+      "headline": "Ukraine: Waves of Russian missiles launches hours before holiday ceasefire",
+      "url": "https://www.france24.com/en/ukraine-waves-of-russian-missiles-launches-hours-before-holiday-ceasefire",
+      "published_at": "2026-12-23T09:39:50Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "France 24",
+      "tags": []
+    },
+    {
+      "id": "rss_826741513e8a30eb",
+      "headline": "Spain's El Gordo lottery awards €2.9 billion",
+      "url": "https://www.france24.com/en/video/20261223-spain-s-el-gordo-lottery-awards-%E2%82%AC2-9-billion",
+      "published_at": "2026-12-23T09:38:20Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "France 24",
+      "tags": [
+        "SPAIN"
+      ]
+    },
+    {
+      "id": "rss_8d73c9b4cfaa2283",
+      "headline": "Russia strikes Ukraine ahead of truce",
+      "url": "https://www.france24.com/en/russia-strikes-ukraine-ahead-of-truce",
+      "published_at": "2026-12-23T09:22:55Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "France 24",
+      "tags": [
+        "RUSSIA"
+      ]
+    },
+    {
+      "id": "rss_b5800fcf2343e9be",
+      "headline": "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
+      "url": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut",
+      "published_at": "2026-12-23T08:10:13Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "France 24",
+      "tags": [
+        "HEZBOLLAH"
       ]
     },
     {
@@ -283,7 +311,7 @@
     },
     {
       "id": "rss_646bde56db6d4455",
-      "headline": "Live: Russian ballistic missiles strike Kyiv and Zaporizhzhia ahead of holiday ceasefires",
+      "headline": "Live: Zelensky blasts Russia's 'asinine evil', 'desire to destroy lives' after pre-ceasefire barrage",
       "url": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires",
       "published_at": "2026-12-23T00:52:58Z",
       "discovered_at": null,
@@ -292,7 +320,9 @@
       "record_kind": "discovery_article",
       "evidence_status": "unreviewed",
       "source": "France 24",
-      "tags": []
+      "tags": [
+        "RUSSIA"
+      ]
     },
     {
       "id": "rss_44d64a081d4b639d",
