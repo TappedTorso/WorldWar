@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-24T14:06:08Z",
-    "attempted_at": "2026-12-24T14:06:08Z",
+    "generated_at_utc": "2026-12-24T23:00:13Z",
+    "attempted_at": "2026-12-24T23:00:13Z",
     "provider": "RSS_FALLBACK",
     "status": "ok-fallback",
     "timespan": "6h",
@@ -9,27 +9,27 @@
     "streams": [
       {
         "name": "core",
+        "status": "ok",
+        "fetched": 0,
+        "query_repaired": true,
+        "possibly_truncated": false
+      },
+      {
+        "name": "tripwire",
         "status": "error",
         "error": "rate_limited status=429",
         "fetched": 0
       },
       {
-        "name": "tripwire",
-        "status": "ok",
-        "fetched": 0,
-        "query_repaired": false,
-        "possibly_truncated": false
-      },
-      {
         "name": "rss_fallback",
         "status": "ok",
-        "fetched": 23,
+        "fetched": 24,
         "feeds": [
           {
             "outlet": "BBC News",
             "status": "ok",
-            "items": 29,
-            "kept": 7
+            "items": 25,
+            "kept": 9
           },
           {
             "outlet": "Al Jazeera",
@@ -41,13 +41,13 @@
             "outlet": "France 24",
             "status": "ok",
             "items": 24,
-            "kept": 12
+            "kept": 11
           }
         ]
       }
     ],
-    "fetched_articles": 23,
-    "previous_event_count": 120,
+    "fetched_articles": 24,
+    "previous_event_count": 23,
     "retained_previous": false,
     "date_semantics": "GDELT seendate is discovery time; publisher time is null unless supplied by publisher RSS.",
     "tagging": {
@@ -64,9 +64,9 @@
   "events": [
     {
       "id": "rss_1ca409d9d5c12926",
-      "headline": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "headline": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
       "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_campaign=rss&at_medium=RSS",
-      "published_at": "2026-12-24T13:27:00Z",
+      "published_at": "2026-12-24T17:14:35Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -78,10 +78,79 @@
       ]
     },
     {
+      "id": "rss_4bafb5abb9fe8061",
+      "headline": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_campaign=rss&at_medium=RSS",
+      "published_at": "2026-12-24T20:56:02Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "BBC News",
+      "tags": [
+        "UKRAINE"
+      ]
+    },
+    {
+      "id": "rss_e5f475c49836e65c",
+      "headline": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_campaign=rss&at_medium=RSS",
+      "published_at": "2026-12-24T21:22:33Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "BBC News",
+      "tags": []
+    },
+    {
+      "id": "rss_7b8760310e19e920",
+      "headline": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_campaign=rss&at_medium=RSS",
+      "published_at": "2026-12-24T15:31:12Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "BBC News",
+      "tags": [
+        "PAKISTAN"
+      ]
+    },
+    {
+      "id": "rss_b9dc5687c1f1c701",
+      "headline": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_campaign=rss&at_medium=RSS",
+      "published_at": "2026-12-24T19:16:27Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "BBC News",
+      "tags": []
+    },
+    {
+      "id": "rss_123ec09f789fcae8",
+      "headline": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+      "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_campaign=rss&at_medium=RSS",
+      "published_at": "2026-12-24T12:35:23Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "BBC News",
+      "tags": []
+    },
+    {
       "id": "rss_fcfeb8d507faa02f",
       "headline": "US and China agree to extend trade truce by six months",
       "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_campaign=rss&at_medium=RSS",
-      "published_at": "2026-12-24T04:50:47Z",
+      "published_at": "2026-12-24T14:25:11Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -93,81 +162,53 @@
       ]
     },
     {
-      "id": "rss_947c17585c290fc7",
-      "headline": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_campaign=rss&at_medium=RSS",
-      "published_at": "2026-12-24T12:52:12Z",
+      "id": "rss_0480c954aa2710e6",
+      "headline": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+      "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_campaign=rss&at_medium=RSS",
+      "published_at": "2026-12-24T19:53:56Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
       "record_kind": "discovery_article",
       "evidence_status": "unreviewed",
       "source": "BBC News",
+      "tags": []
+    },
+    {
+      "id": "rss_b028bafd2c29c351",
+      "headline": "Why talk of US military action against Cuba is growing",
+      "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_campaign=rss&at_medium=RSS",
+      "published_at": "2026-12-24T19:30:36Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "BBC News",
+      "tags": [
+        "CUBA"
+      ]
+    },
+    {
+      "id": "rss_0d28485636ec27bb",
+      "headline": "Could temporary ceasefires lead to lasting peace in Ukraine?",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
+      "published_at": "2026-12-24T20:19:29Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "Al Jazeera",
       "tags": [
         "UKRAINE"
       ]
     },
     {
-      "id": "rss_fe594be57f76d838",
-      "headline": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_campaign=rss&at_medium=RSS",
-      "published_at": "2026-12-23T15:26:37Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "BBC News",
-      "tags": [
-        "IRAN"
-      ]
-    },
-    {
-      "id": "rss_0a04ab508f9f11c6",
-      "headline": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
-      "url": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_campaign=rss&at_medium=RSS",
-      "published_at": "2026-12-24T13:22:27Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "BBC News",
-      "tags": [
-        "UKRAINE"
-      ]
-    },
-    {
-      "id": "rss_04a21929ba02d508",
-      "headline": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
-      "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_campaign=rss&at_medium=RSS",
-      "published_at": "2026-12-24T12:22:55Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "BBC News",
-      "tags": []
-    },
-    {
-      "id": "rss_447b35fdf77f894b",
-      "headline": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
-      "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_campaign=rss&at_medium=RSS",
-      "published_at": "2026-12-23T14:08:12Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "BBC News",
-      "tags": []
-    },
-    {
-      "id": "rss_581adb547ee6db0f",
-      "headline": "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/burkina-faso-mali-niger-warn-against-plots-to-destabilise-aes-alliance?traffic_source=rss",
-      "published_at": "2026-12-24T12:00:14Z",
+      "id": "rss_b36e78c4ec730238",
+      "headline": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
+      "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
+      "published_at": "2026-12-24T18:01:52Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -175,16 +216,31 @@
       "evidence_status": "unreviewed",
       "source": "Al Jazeera",
       "tags": [
-        "BURKINA_FASO",
-        "MALI",
-        "NIGER"
+        "SUDAN",
+        "ETHIOPIA",
+        "RAPID_SUPPORT_FORCES"
       ]
     },
     {
-      "id": "rss_943e1c41dd7a76cd",
-      "headline": "Turkiye begins transfer of Russian S-400 missile systems",
-      "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss",
-      "published_at": "2026-12-24T11:43:44Z",
+      "id": "rss_c30ee9c7f252b78b",
+      "headline": "Yemen’s children take on the burden of feeding families as war rages",
+      "url": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss",
+      "published_at": "2026-12-24T17:38:04Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "Al Jazeera",
+      "tags": [
+        "YEMEN"
+      ]
+    },
+    {
+      "id": "rss_b3c8c962e8f8ce0e",
+      "headline": "Manchester United need ‘warriors’ in January transfer window: Pochettino",
+      "url": "https://www.aljazeera.com/sports/2026/12/24/pochettino-says-man-utd-need-warriors-in-transfer-window?traffic_source=rss",
+      "published_at": "2026-12-24T17:21:51Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -194,38 +250,81 @@
       "tags": []
     },
     {
-      "id": "rss_43c9f8add8c8cacb",
-      "headline": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
-      "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss",
-      "published_at": "2026-12-24T10:34:32Z",
+      "id": "rss_67eadb801ab6d5d8",
+      "headline": "Trump says weighing whether Cuba military action necessary",
+      "url": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
+      "published_at": "2026-12-24T21:29:40Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
       "record_kind": "discovery_article",
       "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
+      "source": "France 24",
+      "tags": [
+        "CUBA"
+      ]
+    },
+    {
+      "id": "rss_f93aa5e6ce4acce9",
+      "headline": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
+      "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
+      "published_at": "2026-12-24T19:54:09Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "France 24",
       "tags": [
         "RUSSIA"
       ]
     },
     {
-      "id": "rss_a2f306590831ad6d",
-      "headline": "What’s an FP-7, Ukraine’s first locally produced ballistic missile?",
-      "url": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
-      "published_at": "2026-12-24T08:25:13Z",
+      "id": "rss_f9f1d23964963c10",
+      "headline": "Christmas: What do Ukrainians and Russians think about the truce?",
+      "url": "https://www.france24.com/en/video/20261224-christmas-what-do-ukrainians-and-russians-think-about-the-truce",
+      "published_at": "2026-12-24T17:15:11Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
       "record_kind": "discovery_article",
       "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
+      "source": "France 24",
       "tags": []
     },
     {
-      "id": "rss_7dde755e4b8e915d",
-      "headline": "Bethlehem celebrates Christmas with hopes for post-war future in occupied West Bank",
-      "url": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank",
-      "published_at": "2026-12-24T13:07:40Z",
+      "id": "rss_13abaee8d6c3cced",
+      "headline": "Ukraine: Is there any chance of an extension to the ceasefire?",
+      "url": "https://www.france24.com/en/video/20261224-ukraine-is-there-any-chance-of-an-extension-to-the-ceasefire",
+      "published_at": "2026-12-24T17:01:11Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "France 24",
+      "tags": []
+    },
+    {
+      "id": "rss_4268b720ef85ca67",
+      "headline": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+      "url": "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
+      "published_at": "2026-12-24T15:54:34Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "France 24",
+      "tags": [
+        "RUSSIA"
+      ]
+    },
+    {
+      "id": "rss_dccc0f8c06c3ec7d",
+      "headline": "Ukraine: The Christmas truce takes effect after days of intense strikes",
+      "url": "https://www.france24.com/en/video/20261224-ukraine-the-christmas-truce-takes-effect-after-days-of-intense-strikes",
+      "published_at": "2026-12-24T15:27:23Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -302,94 +401,6 @@
       "evidence_status": "unreviewed",
       "source": "France 24",
       "tags": []
-    },
-    {
-      "id": "rss_c11b7f3348bbfba5",
-      "headline": "Christmas truce takes effect in war-weary Ukraine",
-      "url": "https://www.france24.com/en/video/20261224-christmas-truce-takes-effect-in-war-weary-ukraine",
-      "published_at": "2026-12-24T09:53:20Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "France 24",
-      "tags": []
-    },
-    {
-      "id": "rss_f8c0958d2b76ee74",
-      "headline": "UN warns that 340,000 people in Haiti need 'urgent assistance'",
-      "url": "https://www.france24.com/en/americas/20261224-un-warns-that-340-000-people-in-haiti-need-urgent-assistance",
-      "published_at": "2026-12-24T09:34:10Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "France 24",
-      "tags": [
-        "HAITI"
-      ]
-    },
-    {
-      "id": "rss_37933290294a5749",
-      "headline": "Live: EU, European leaders back Ukraine's call for continuous truce until January 8",
-      "url": "https://www.france24.com/en/europe/20261224-live-ukrainian-drone-strikes-kill-two-people-in-russia-overnight-say-governors",
-      "published_at": "2026-12-24T06:56:59Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "France 24",
-      "tags": [
-        "RUSSIA"
-      ]
-    },
-    {
-      "id": "rss_f313105260d67e6e",
-      "headline": "Pakistani air strikes kill several in Afghanistan as cross-border fighting escalates",
-      "url": "https://www.france24.com/en/asia-pacific/20261224-pakistani-airstrikes-kill-several-in-afghanistan-as-cross-border-fighting-escalates",
-      "published_at": "2026-12-24T04:19:44Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "France 24",
-      "tags": [
-        "AFGHANISTAN"
-      ]
-    },
-    {
-      "id": "rss_eadea7c79a730b58",
-      "headline": "US and China extend trade truce by six months, freezing tariffs until July",
-      "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
-      "published_at": "2026-12-24T00:54:09Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "France 24",
-      "tags": [
-        "CHINA"
-      ]
-    },
-    {
-      "id": "rss_fd2d4fd5232e24f8",
-      "headline": "Fragile Christmas truce begins in Ukraine after a day of deadly Russian strikes",
-      "url": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
-      "published_at": "2026-12-23T23:38:15Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "France 24",
-      "tags": [
-        "UKRAINE"
-      ]
     }
   ]
 }
