@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-24T23:00:13Z",
-    "attempted_at": "2026-12-24T23:00:13Z",
+    "generated_at_utc": "2026-12-25T06:14:55Z",
+    "attempted_at": "2026-12-25T06:14:55Z",
     "provider": "RSS_FALLBACK",
     "status": "ok-fallback",
     "timespan": "6h",
@@ -9,10 +9,9 @@
     "streams": [
       {
         "name": "core",
-        "status": "ok",
-        "fetched": 0,
-        "query_repaired": true,
-        "possibly_truncated": false
+        "status": "error",
+        "error": "rate_limited status=429",
+        "fetched": 0
       },
       {
         "name": "tripwire",
@@ -28,7 +27,7 @@
           {
             "outlet": "BBC News",
             "status": "ok",
-            "items": 25,
+            "items": 26,
             "kept": 9
           },
           {
@@ -47,7 +46,7 @@
       }
     ],
     "fetched_articles": 24,
-    "previous_event_count": 23,
+    "previous_event_count": 24,
     "retained_previous": false,
     "date_semantics": "GDELT seendate is discovery time; publisher time is null unless supplied by publisher RSS.",
     "tagging": {
@@ -63,10 +62,10 @@
   },
   "events": [
     {
-      "id": "rss_1ca409d9d5c12926",
-      "headline": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_campaign=rss&at_medium=RSS",
-      "published_at": "2026-12-24T17:14:35Z",
+      "id": "rss_521c7198264b7e28",
+      "headline": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_campaign=rss&at_medium=RSS",
+      "published_at": "2026-12-25T05:56:40Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -74,6 +73,7 @@
       "evidence_status": "unreviewed",
       "source": "BBC News",
       "tags": [
+        "RUSSIA",
         "UKRAINE"
       ]
     },
@@ -96,7 +96,7 @@
       "id": "rss_e5f475c49836e65c",
       "headline": "Christmas Eve storms bring flight chaos and flood warnings to US",
       "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_campaign=rss&at_medium=RSS",
-      "published_at": "2026-12-24T21:22:33Z",
+      "published_at": "2026-12-25T01:21:15Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -122,7 +122,7 @@
     },
     {
       "id": "rss_b9dc5687c1f1c701",
-      "headline": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+      "headline": "Demand for cash jumps in Canada after cyber-attack warning",
       "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_campaign=rss&at_medium=RSS",
       "published_at": "2026-12-24T19:16:27Z",
       "discovered_at": null,
@@ -190,10 +190,10 @@
       ]
     },
     {
-      "id": "rss_0d28485636ec27bb",
-      "headline": "Could temporary ceasefires lead to lasting peace in Ukraine?",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
-      "published_at": "2026-12-24T20:19:29Z",
+      "id": "rss_9f564cc6e6245bda",
+      "headline": "Khartoum’s Christians look to church for hope after years of Sudan war",
+      "url": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
+      "published_at": "2026-12-25T05:28:55Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -201,14 +201,30 @@
       "evidence_status": "unreviewed",
       "source": "Al Jazeera",
       "tags": [
+        "SUDAN"
+      ]
+    },
+    {
+      "id": "rss_0cb452a4c367483f",
+      "headline": "Trump welcomes Russia-Ukraine Christmas ceasefire",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
+      "published_at": "2026-12-25T03:58:01Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "Al Jazeera",
+      "tags": [
+        "RUSSIA",
         "UKRAINE"
       ]
     },
     {
-      "id": "rss_b36e78c4ec730238",
-      "headline": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
-      "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
-      "published_at": "2026-12-24T18:01:52Z",
+      "id": "rss_f089590f27831c42",
+      "headline": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+      "published_at": "2026-12-25T00:00:00Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -216,31 +232,14 @@
       "evidence_status": "unreviewed",
       "source": "Al Jazeera",
       "tags": [
-        "SUDAN",
-        "ETHIOPIA",
-        "RAPID_SUPPORT_FORCES"
+        "IRAN"
       ]
     },
     {
-      "id": "rss_c30ee9c7f252b78b",
-      "headline": "Yemen’s children take on the burden of feeding families as war rages",
-      "url": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss",
-      "published_at": "2026-12-24T17:38:04Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
-      "tags": [
-        "YEMEN"
-      ]
-    },
-    {
-      "id": "rss_b3c8c962e8f8ce0e",
-      "headline": "Manchester United need ‘warriors’ in January transfer window: Pochettino",
-      "url": "https://www.aljazeera.com/sports/2026/12/24/pochettino-says-man-utd-need-warriors-in-transfer-window?traffic_source=rss",
-      "published_at": "2026-12-24T17:21:51Z",
+      "id": "rss_00e860ad0f45ca65",
+      "headline": "Libya’s eastern commander hands military command to son in succession move",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
+      "published_at": "2026-12-24T23:28:18Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -276,7 +275,8 @@
       "evidence_status": "unreviewed",
       "source": "France 24",
       "tags": [
-        "RUSSIA"
+        "RUSSIA",
+        "UKRAINE"
       ]
     },
     {
@@ -303,7 +303,9 @@
       "record_kind": "discovery_article",
       "evidence_status": "unreviewed",
       "source": "France 24",
-      "tags": []
+      "tags": [
+        "UKRAINE"
+      ]
     },
     {
       "id": "rss_4268b720ef85ca67",
