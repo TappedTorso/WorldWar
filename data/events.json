@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-25T23:00:04Z",
-    "attempted_at": "2026-12-25T23:00:04Z",
+    "generated_at_utc": "2026-12-26T06:02:53Z",
+    "attempted_at": "2026-12-26T06:02:53Z",
     "provider": "RSS_FALLBACK",
     "status": "ok-fallback",
     "timespan": "6h",
@@ -16,10 +16,9 @@
       },
       {
         "name": "tripwire",
-        "status": "ok",
-        "fetched": 0,
-        "query_repaired": false,
-        "possibly_truncated": false
+        "status": "error",
+        "error": "rate_limited status=429",
+        "fetched": 0
       },
       {
         "name": "rss_fallback",
@@ -30,13 +29,13 @@
             "outlet": "BBC News",
             "status": "ok",
             "items": 23,
-            "kept": 6
+            "kept": 4
           },
           {
             "outlet": "Al Jazeera",
             "status": "ok",
             "items": 25,
-            "kept": 8
+            "kept": 10
           },
           {
             "outlet": "France 24",
@@ -48,7 +47,7 @@
       }
     ],
     "fetched_articles": 21,
-    "previous_event_count": 120,
+    "previous_event_count": 21,
     "retained_previous": false,
     "date_semantics": "GDELT seendate is discovery time; publisher time is null unless supplied by publisher RSS.",
     "tagging": {
@@ -65,9 +64,9 @@
   "events": [
     {
       "id": "rss_d9a4928ccb840272",
-      "headline": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+      "headline": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_campaign=rss&at_medium=RSS",
-      "published_at": "2026-12-25T22:23:34Z",
+      "published_at": "2026-12-26T04:59:12Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -75,8 +74,7 @@
       "evidence_status": "unreviewed",
       "source": "BBC News",
       "tags": [
-        "RUSSIA",
-        "UKRAINE"
+        "RUSSIA"
       ]
     },
     {
@@ -93,19 +91,6 @@
       "tags": [
         "CHINA"
       ]
-    },
-    {
-      "id": "rss_b9dc5687c1f1c701",
-      "headline": "Demand for cash jumps in Canada after cyber-attack warning",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_campaign=rss&at_medium=RSS",
-      "published_at": "2026-12-24T19:16:27Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "BBC News",
-      "tags": []
     },
     {
       "id": "rss_7b8760310e19e920",
@@ -136,18 +121,124 @@
       "tags": []
     },
     {
-      "id": "rss_b028bafd2c29c351",
-      "headline": "Why talk of US military action against Cuba is growing",
-      "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_campaign=rss&at_medium=RSS",
-      "published_at": "2026-12-24T19:30:36Z",
+      "id": "rss_3c8f55b030eb188a",
+      "headline": "US warship spotted near Cuba as military tensions escalate",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
+      "published_at": "2026-12-26T05:16:38Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
       "record_kind": "discovery_article",
       "evidence_status": "unreviewed",
-      "source": "BBC News",
+      "source": "Al Jazeera",
       "tags": [
         "CUBA"
+      ]
+    },
+    {
+      "id": "rss_d9a66e5772d0fe6b",
+      "headline": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
+      "url": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate?traffic_source=rss",
+      "published_at": "2026-12-26T04:19:01Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "Al Jazeera",
+      "tags": []
+    },
+    {
+      "id": "rss_2cc85b7f8e4bc284",
+      "headline": "Kyiv attacked by missiles as Christmas ceasefire ends",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
+      "published_at": "2026-12-26T03:26:31Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "Al Jazeera",
+      "tags": []
+    },
+    {
+      "id": "rss_9d028854a7c04ca3",
+      "headline": "US warship spotted off Cuban coast as fears of strike grow",
+      "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
+      "published_at": "2026-12-26T02:38:16Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "Al Jazeera",
+      "tags": []
+    },
+    {
+      "id": "rss_b11f8a71fa221302",
+      "headline": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+      "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+      "published_at": "2026-12-26T01:27:27Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "Al Jazeera",
+      "tags": []
+    },
+    {
+      "id": "rss_15bab6bfe8ee04c1",
+      "headline": "Israeli military officer tells class to shoot four-year-old children",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss",
+      "published_at": "2026-12-26T01:08:32Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "Al Jazeera",
+      "tags": []
+    },
+    {
+      "id": "rss_80912da7a0c91cbb",
+      "headline": "Iranians mark Christmas amid war and economic hardship",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss",
+      "published_at": "2026-12-26T01:01:03Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "Al Jazeera",
+      "tags": []
+    },
+    {
+      "id": "rss_251268dbdc4d625a",
+      "headline": "King Charles warns of technology’s potential for harm in Christmas message",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
+      "published_at": "2026-12-26T00:19:26Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "Al Jazeera",
+      "tags": []
+    },
+    {
+      "id": "rss_b5c8d942cae83be7",
+      "headline": "Iran war live: Tehran sees no serious US moves on ceasefire talks",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+      "published_at": "2026-12-26T00:00:00Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "Al Jazeera",
+      "tags": [
+        "IRAN"
       ]
     },
     {
@@ -164,105 +255,6 @@
       "tags": [
         "IRAN"
       ]
-    },
-    {
-      "id": "rss_15ff652b47f269ed",
-      "headline": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
-      "published_at": "2026-12-25T20:18:38Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
-      "tags": []
-    },
-    {
-      "id": "rss_f24a7744e4a77155",
-      "headline": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
-      "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
-      "published_at": "2026-12-25T20:12:52Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
-      "tags": [
-        "IRAN"
-      ]
-    },
-    {
-      "id": "rss_9b23b41a22f0b97c",
-      "headline": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
-      "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
-      "published_at": "2026-12-25T17:51:58Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
-      "tags": [
-        "YEMEN"
-      ]
-    },
-    {
-      "id": "rss_ed31524a70ae3d9e",
-      "headline": "Finland says it likely shot down an armed Russian cruise missile",
-      "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
-      "published_at": "2026-12-25T15:10:00Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
-      "tags": []
-    },
-    {
-      "id": "rss_2d0ba32999aaea56",
-      "headline": "Supply chain ‘chaos’: China warns US against signing export bill",
-      "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
-      "published_at": "2026-12-25T15:02:20Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
-      "tags": [
-        "CHINA"
-      ]
-    },
-    {
-      "id": "rss_eb95bf02432ba078",
-      "headline": "Russia says ceasefire holding as both sides report thousands of violations",
-      "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
-      "published_at": "2026-12-25T13:23:27Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
-      "tags": [
-        "RUSSIA"
-      ]
-    },
-    {
-      "id": "rss_eab06b4fdaba35e1",
-      "headline": "‘Somali refugees can seek other relief options against deportation,’ says U",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u?traffic_source=rss",
-      "published_at": "2026-12-25T12:20:19Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
-      "tags": []
     },
     {
       "id": "rss_494b80f45ea0a240",
