@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-26T13:17:09Z",
-    "attempted_at": "2026-12-26T13:17:09Z",
+    "generated_at_utc": "2026-12-26T21:57:20Z",
+    "attempted_at": "2026-12-26T21:57:20Z",
     "provider": "RSS_FALLBACK",
     "status": "ok-fallback",
     "timespan": "6h",
@@ -9,32 +9,34 @@
     "streams": [
       {
         "name": "core",
-        "status": "error",
-        "error": "rate_limited status=429",
-        "fetched": 0
+        "status": "ok",
+        "fetched": 0,
+        "query_repaired": true,
+        "possibly_truncated": false
       },
       {
         "name": "tripwire",
-        "status": "error",
-        "error": "rate_limited status=429",
-        "fetched": 0
+        "status": "ok",
+        "fetched": 0,
+        "query_repaired": false,
+        "possibly_truncated": false
       },
       {
         "name": "rss_fallback",
         "status": "ok",
-        "fetched": 15,
+        "fetched": 19,
         "feeds": [
           {
             "outlet": "BBC News",
             "status": "ok",
-            "items": 26,
-            "kept": 4
+            "items": 30,
+            "kept": 5
           },
           {
             "outlet": "Al Jazeera",
             "status": "ok",
             "items": 25,
-            "kept": 4
+            "kept": 7
           },
           {
             "outlet": "France 24",
@@ -45,8 +47,8 @@
         ]
       }
     ],
-    "fetched_articles": 15,
-    "previous_event_count": 21,
+    "fetched_articles": 19,
+    "previous_event_count": 15,
     "retained_previous": false,
     "date_semantics": "GDELT seendate is discovery time; publisher time is null unless supplied by publisher RSS.",
     "tagging": {
@@ -63,7 +65,7 @@
   "events": [
     {
       "id": "rss_d9a4928ccb840272",
-      "headline": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "headline": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_campaign=rss&at_medium=RSS",
       "published_at": "2026-12-26T13:05:14Z",
       "discovered_at": null,
@@ -72,9 +74,37 @@
       "record_kind": "discovery_article",
       "evidence_status": "unreviewed",
       "source": "BBC News",
+      "tags": []
+    },
+    {
+      "id": "rss_d8b277c1b5750c54",
+      "headline": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_campaign=rss&at_medium=RSS",
+      "published_at": "2026-12-26T16:48:08Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "BBC News",
       "tags": [
-        "RUSSIA",
-        "UKRAINE"
+        "RUSSIA"
+      ]
+    },
+    {
+      "id": "rss_e65a359e98d9ac83",
+      "headline": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_campaign=rss&at_medium=RSS",
+      "published_at": "2026-12-26T21:38:10Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "BBC News",
+      "tags": [
+        "ISRAEL",
+        "HEZBOLLAH"
       ]
     },
     {
@@ -93,21 +123,6 @@
       ]
     },
     {
-      "id": "rss_7b8760310e19e920",
-      "headline": "At least 19 people killed in suicide bombing at Pakistan funeral",
-      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_campaign=rss&at_medium=RSS",
-      "published_at": "2026-12-24T15:31:12Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "BBC News",
-      "tags": [
-        "PAKISTAN"
-      ]
-    },
-    {
       "id": "rss_0480c954aa2710e6",
       "headline": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
       "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_campaign=rss&at_medium=RSS",
@@ -121,10 +136,10 @@
       "tags": []
     },
     {
-      "id": "rss_cc452220385a80a9",
-      "headline": "Iraq tightens security as Kataib Hezbollah warns people to avoid US embassy",
-      "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
-      "published_at": "2026-12-26T12:38:46Z",
+      "id": "rss_b87fb1f27573e6ad",
+      "headline": "Poland and Finland report new Russian military airspace violations",
+      "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+      "published_at": "2026-12-26T21:25:48Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -132,15 +147,58 @@
       "evidence_status": "unreviewed",
       "source": "Al Jazeera",
       "tags": [
-        "IRAQ",
-        "HEZBOLLAH"
+        "POLAND"
       ]
     },
     {
-      "id": "rss_e0ef41da635c2d32",
-      "headline": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
-      "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
-      "published_at": "2026-12-26T09:35:41Z",
+      "id": "rss_2afc317a85c4a6a8",
+      "headline": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+      "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
+      "published_at": "2026-12-26T19:31:34Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "Al Jazeera",
+      "tags": []
+    },
+    {
+      "id": "rss_914a6acc6f118148",
+      "headline": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+      "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+      "published_at": "2026-12-26T18:44:12Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "Al Jazeera",
+      "tags": [
+        "RUSSIA",
+        "UKRAINE"
+      ]
+    },
+    {
+      "id": "rss_b4aae85d55a27d43",
+      "headline": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+      "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+      "published_at": "2026-12-26T17:54:47Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "Al Jazeera",
+      "tags": [
+        "YEMEN"
+      ]
+    },
+    {
+      "id": "rss_8a31a8313cd467fa",
+      "headline": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+      "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
+      "published_at": "2026-12-26T16:39:26Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -152,26 +210,10 @@
       ]
     },
     {
-      "id": "rss_dc260f6d60f3aad3",
-      "headline": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
-      "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
-      "published_at": "2026-12-26T07:55:15Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "Al Jazeera",
-      "tags": [
-        "SUDAN",
-        "RAPID_SUPPORT_FORCES"
-      ]
-    },
-    {
-      "id": "rss_e5304bebb63e72e5",
-      "headline": "War and inflation define uncertain future prospects for Iranians",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
-      "published_at": "2026-12-26T06:26:45Z",
+      "id": "rss_df10fb4b1c4a07cf",
+      "headline": "Ukrainian war widow joins border guards after husband’s death",
+      "url": "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss",
+      "published_at": "2026-12-26T15:27:40Z",
       "discovered_at": null,
       "provider_seen_raw": null,
       "date_basis": "publisher",
@@ -179,6 +221,47 @@
       "evidence_status": "unreviewed",
       "source": "Al Jazeera",
       "tags": []
+    },
+    {
+      "id": "rss_1a8361a973c50711",
+      "headline": "South Sudanese refugee honoured as ‘Poet of the Year’ in Kenya",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya?traffic_source=rss",
+      "published_at": "2026-12-26T15:04:20Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "Al Jazeera",
+      "tags": []
+    },
+    {
+      "id": "rss_d4f0c66d80d1bb35",
+      "headline": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+      "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
+      "published_at": "2026-12-26T21:11:33Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "France 24",
+      "tags": []
+    },
+    {
+      "id": "rss_5e7c7265fede11ce",
+      "headline": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
+      "url": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
+      "published_at": "2026-12-26T16:58:49Z",
+      "discovered_at": null,
+      "provider_seen_raw": null,
+      "date_basis": "publisher",
+      "record_kind": "discovery_article",
+      "evidence_status": "unreviewed",
+      "source": "France 24",
+      "tags": [
+        "UKRAINE"
+      ]
     },
     {
       "id": "rss_631dae45ede5abf7",
@@ -225,7 +308,7 @@
     },
     {
       "id": "rss_bacffbe693f2d288",
-      "headline": "Ukraine war live: Russian strikes on Kyiv leave over 3,000 residential buildings without heating",
+      "headline": "Polish army says airspace breached by Russian drone",
       "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
       "published_at": "2026-12-26T06:05:34Z",
       "discovered_at": null,
@@ -234,9 +317,7 @@
       "record_kind": "discovery_article",
       "evidence_status": "unreviewed",
       "source": "France 24",
-      "tags": [
-        "UKRAINE"
-      ]
+      "tags": []
     },
     {
       "id": "rss_494b80f45ea0a240",
@@ -252,34 +333,6 @@
       "tags": [
         "PAKISTAN"
       ]
-    },
-    {
-      "id": "rss_9ae83cda3a534619",
-      "headline": "Santa visits war-torn Goma, DRC",
-      "url": "https://www.france24.com/en/santa-visits-war-torn-goma-drc",
-      "published_at": "2026-12-25T11:37:59Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "France 24",
-      "tags": [
-        "DEMOCRATIC_REPUBLIC_OF_CONGO"
-      ]
-    },
-    {
-      "id": "rss_e787e54dd13d77c1",
-      "headline": "Kyiv, Moscow trade blame over ceasefire violations",
-      "url": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
-      "published_at": "2026-12-25T11:33:43Z",
-      "discovered_at": null,
-      "provider_seen_raw": null,
-      "date_basis": "publisher",
-      "record_kind": "discovery_article",
-      "evidence_status": "unreviewed",
-      "source": "France 24",
-      "tags": []
     }
   ]
 }
